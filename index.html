@@ -7,13 +7,10 @@ initial-scale=1.0">
 <title>Рахматуллин Рамазан // СЗ-245/б // ЮУрГТК</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <style>
-/* Палитра брутализма и киберсигилизма: чёрный фон и бледно-синие
-акценты */
 :root {
 --bg-black: #05070a;
 --bg-panel: #0a0f17;
 --bg-card: #0d141f;
-
 --ice-blue: #9ec5e8;
 --ice-light: #d6ebff;
 --ice-dim: #52779b;
@@ -22,8 +19,8 @@ initial-scale=1.0">
 --font-sans: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial,
 sans-serif;
 }
-/* Строгие прямые углы 0px и полноэкранная сетка */
 * {
+
 box-sizing: border-box;
 margin: 0;
 padding: 0;
@@ -47,8 +44,6 @@ linear-gradient(to bottom, rgba(158, 197, 232, 0.035) 1px,
 transparent 1px);
 background-size: 32px 32px;
 }
-/* Внешний контейнер, адаптированный под блок «По коду» на Google
-Сайтах */
 .embed-shell {
 width: 100%;
 max-width: 100%;
@@ -57,11 +52,9 @@ display: flex;
 flex-direction: column;
 padding-bottom: 5.5rem;
 }
-/* Орнамент киберсигилизма на фоне */
 .sigil-bg {
 position: fixed;
 top: 50%;
-
 left: 50%;
 transform: translate(-50%, -50%);
 width: min(76vw, 76vh);
@@ -75,7 +68,7 @@ animation: sigilSpin 120s linear infinite;
 from { transform: translate(-50%, -50%) rotate(0deg); }
 to { transform: translate(-50%, -50%) rotate(360deg); }
 }
-/* Верхняя панель навигации */
+
 .top-nav {
 position: sticky;
 top: 0;
@@ -105,7 +98,6 @@ gap: 0.55rem;
 font-family: var(--font-mono);
 font-weight: 700;
 font-size: clamp(0.76rem, 1vw, 0.92rem);
-
 letter-spacing: 0.1em;
 color: var(--ice-blue);
 text-transform: uppercase;
@@ -120,6 +112,7 @@ align-items: center;
 justify-content: center;
 overflow: hidden;
 flex-shrink: 0;
+
 }
 .logo-frame img {
 width: 100%;
@@ -149,7 +142,6 @@ font-size: clamp(0.68rem, 0.82vw, 0.78rem);
 text-transform: uppercase;
 letter-spacing: 0.06em;
 cursor: pointer;
-
 transition: background-color 0.14s ease, color 0.14s ease,
 border-color 0.14s ease;
 }
@@ -163,8 +155,8 @@ background-color: var(--ice-blue);
 color: var(--bg-black);
 border-color: var(--ice-blue);
 font-weight: 700;
+
 }
-/* Основной контент разделов */
 .stage-main {
 position: relative;
 z-index: 1;
@@ -191,7 +183,6 @@ gap: 0.85rem;
 @keyframes viewIn {
 from { opacity: 0; transform: translateY(4px); }
 to { opacity: 1; transform: translateY(0); }
-
 }
 .section-header {
 width: 100%;
@@ -206,6 +197,7 @@ align-items: center;
 justify-content: space-between;
 gap: 0.65rem;
 }
+
 .header-code {
 position: absolute;
 top: -0.58rem;
@@ -236,7 +228,6 @@ background-color: rgba(158, 197, 232, 0.08);
 border: 1px solid var(--ice-blue);
 padding: 0.25rem 0.55rem;
 display: inline-block;
-
 }
 .brutal-card {
 width: 100%;
@@ -250,6 +241,7 @@ border-color: var(--ice-blue);
 }
 .card-title {
 font-family: var(--font-mono);
+
 font-size: clamp(0.84rem, 1.05vw, 0.98rem);
 font-weight: 700;
 text-transform: uppercase;
@@ -278,7 +270,6 @@ gap: 0.85rem;
 }
 @media (min-width: 900px) {
 .grid-3 {
-
 grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 }
@@ -293,6 +284,7 @@ gap: 0.85rem;
 grid-template-columns: minmax(210px, 265px) minmax(0, 1fr);
 }
 }
+
 .media-frame {
 width: 100%;
 max-height: 290px;
@@ -322,7 +314,6 @@ font-family: var(--font-mono);
 font-size: 0.65rem;
 letter-spacing: 0.08em;
 }
-
 .media-sub {
 margin-top: 0.55rem;
 padding: 0.45rem 0.6rem;
@@ -337,6 +328,7 @@ color: var(--ice-light);
 max-height: 42px;
 width: auto;
 object-fit: contain;
+
 border: 1px solid var(--border-color);
 background-color: var(--bg-panel);
 padding: 0.2rem 0.4rem;
@@ -364,7 +356,6 @@ color: var(--ice-dim);
 }
 .info-val {
 font-size: 0.9rem;
-
 color: var(--ice-light);
 overflow-wrap: anywhere;
 }
@@ -379,6 +370,7 @@ margin-bottom: 0.45rem;
 font-size: 0.89rem;
 color: var(--ice-light);
 }
+
 .bullet-list li:last-child {
 margin-bottom: 0;
 }
@@ -406,7 +398,6 @@ grid-template-columns: 92px 1fr;
 }
 .achievement-thumb {
 width: 92px;
-
 height: 66px;
 object-fit: cover;
 border: 1px solid var(--ice-blue);
@@ -422,6 +413,7 @@ display: flex;
 flex-direction: column;
 gap: 0.6rem;
 }
+
 .career-item {
 position: relative;
 background-color: var(--bg-panel);
@@ -450,7 +442,6 @@ margin-bottom: 0.12rem;
 .standard-link {
 display: flex;
 align-items: center;
-
 justify-content: space-between;
 gap: 0.5rem;
 padding: 0.58rem 0.8rem;
@@ -466,6 +457,7 @@ transition: background-color 0.14s ease, color 0.14s ease;
 }
 .standard-link:hover {
 background-color: var(--ice-blue);
+
 color: var(--bg-black);
 font-weight: 700;
 }
@@ -482,20 +474,19 @@ text-align: center;
 }
 .qr-graphic {
 width: min(176px, 100%);
-height: auto;
+aspect-ratio: 9 / 16;
+max-height: 220px;
+object-fit: contain;
 border: 2px solid var(--ice-blue);
-background-color: #ffffff;
+background-color: #141517;
 display: block;
 }
-/* Динамическая отслеживающая нижняя полоса («дно сайта»), плавно
-движущаяся вместе с экраном */
 .kinetic-bottom-bar {
 position: fixed;
 left: 0;
 right: 0;
 bottom: 0;
 z-index: 50;
-
 width: 100%;
 background-color: rgba(5, 7, 10, 0.95);
 border-top: 2px solid var(--ice-blue);
@@ -511,6 +502,7 @@ background-color: rgba(158, 197, 232, 0.14);
 position: relative;
 overflow: hidden;
 }
+
 .kinetic-progress-fill {
 height: 100%;
 width: var(--scroll-progress, 0%);
@@ -539,9 +531,7 @@ color: var(--ice-blue);
 }
 </style>
 </head>
-
 <body>
-<!-- Орнамент киберсигилизма -->
 <svg class="sigil-bg" viewBox="0 0 240 240" fill="none"
 stroke="#9ec5e8" stroke-width="1" aria-hidden="true">
 <polygon points="120,10 144,82 220,62 162,116 230,120 162,124
@@ -553,14 +543,12 @@ stroke="#9ec5e8" stroke-width="1" aria-hidden="true">
 <line x1="15" y1="120" x2="225" y2="120"/>
 </svg>
 <div class="embed-shell" id="embedShell">
-<!-- Верхняя навигация -->
 <header class="top-nav">
 <div class="top-nav-row">
 <div class="brand-unit">
-<span class="logo-frame">
-<img class="js-college-logo" src="Logo-YUUrGTK-200.png"
 
-alt="Логотип ЮУрГТК">
+<span class="logo-frame">
+<img src="Logo-YUUrGTK-200.png" alt="Логотип ЮУрГТК">
 </span>
 <span>ЮУрГТК // СЗ-245/б</span>
 </div>
@@ -591,18 +579,14 @@ data-section="contacts">Контакты</button>
 </nav>
 </div>
 </header>
-<!-- Основная область -->
 <main class="stage-main">
-<!-- 1. ГЛАВНАЯ -->
-
 <section id="home" class="section-view active">
 <div class="section-header">
 <span class="header-code">// SEC_01 // ГЛАВНАЯ</span>
 <div class="flex flex-wrap items-center gap-3">
-<img class="js-college-logo college-logo-img"
+<img class="college-logo-img" src="Logo-YUUrGTK-200.png"
 
-src="Logo-YUUrGTK-200.png" alt="Логотип ЮУрГТК">
-
+alt="Логотип ЮУрГТК">
 <div>
 <h1 class="section-heading">Рахматуллин Рамазан</h1>
 <p class="font-mono text-xs mt-0.5" style="color:
@@ -622,15 +606,13 @@ var(--ice-blue);">
 <div class="brutal-card">
 <h2 class="card-title">ID // 08.02.01</h2>
 <div class="media-frame">
+
 <span class="media-badge">[SIGIL // 01]</span>
 <img
-class="js-drive-media"
 
 src="https://drive.google.com/uc?export=view&id=1k-pvHayqv3jTkDfiR8ijv
-FUfzr-NHiIc"
+FUfzr-NHiIc" alt="Рахматуллин Рамазан — СЗ-245/б">
 
-alt="Рахматуллин Рамазан — СЗ-245/б"
->
 </div>
 <div class="media-sub">
 <div class="font-bold">РАХМАТУЛЛИН РАМАЗАН //
@@ -654,7 +636,6 @@ alt="Рахматуллин Рамазан — СЗ-245/б"
 
 Ильдарович</span>
 </li>
-
 <li class="info-row">
 <span class="info-key">Учебное заведение</span>
 <span class="info-val">ГБПОУ «Южно-Уральский
@@ -678,7 +659,6 @@ alt="Рахматуллин Рамазан — СЗ-245/б"
 </div>
 </div>
 </section>
-<!-- 2. РЕЗЮМЕ -->
 <section id="resume" class="section-view">
 <div class="section-header">
 <span class="header-code">// SEC_02 // РЕЗЮМЕ</span>
@@ -705,14 +685,10 @@ var(--ice-blue);">
 <div class="media-frame">
 <span class="media-badge">[SIGIL // 02]</span>
 <img
-class="js-drive-media"
 
 src="https://drive.google.com/uc?export=view&id=1k-pvHayqv3jTkDfiR8ijv
-FUfzr-NHiIc"
+FUfzr-NHiIc" alt="Рахматуллин Рамазан Ильдарович // СЗ-245/б">
 
-alt="Рахматуллин Рамазан Ильдарович // СЗ-245/б"
-
->
 </div>
 <div class="media-sub">
 <div class="font-bold">РАХМАТУЛЛИН РАМАЗАН
@@ -751,6 +727,7 @@ text-decoration: underline;">
 
 https://vk.ru/id609212173
 </a>
+
 </span>
 </li>
 <li class="info-row">
@@ -769,7 +746,6 @@ https://vk.ru/id609212173
 </div>
 </div>
 <div class="grid-2">
-
 <div class="brutal-card">
 <h2 class="card-title">Образование</h2>
 <ul class="bullet-list">
@@ -806,20 +782,19 @@ https://vk.ru/id609212173
 <div class="flex flex-wrap gap-1.5">
 <span class="ice-tag">Каменщик</span>
 <span class="ice-tag">Арматурщик</span>
+
 <span class="ice-tag">Бетонщик</span>
 </div>
 </div>
 </div>
 </section>
-<!-- 3. ОБУЧЕНИЕ -->
 <section id="study" class="section-view">
 <div class="section-header">
 <span class="header-code">// SEC_03 // ОБУЧЕНИЕ</span>
 <div class="flex flex-wrap items-center gap-3">
-<img class="js-college-logo college-logo-img"
+<img class="college-logo-img" src="Logo-YUUrGTK-200.png"
 
-src="Logo-YUUrGTK-200.png" alt="Логотип ЮУрГТК">
-
+alt="Логотип ЮУрГТК">
 <div>
 <h1 class="section-heading">Обучение // Специальность
 
@@ -864,6 +839,7 @@ var(--ice-blue);">
 <h2 class="card-title">Формируемый практический опыт</h2>
 <ul class="bullet-list">
 <li>Подбор строительных конструкций и материалов</li>
+
 <li>Разработка архитектурно-строительных чертежей</li>
 <li>Выполнение расчетов и проектирование строительных
 
@@ -891,19 +867,16 @@ var(--ice-blue);">
 </ul>
 </div>
 </div>
-
 <div class="brutal-card">
 <h2 class="card-title">Стандарты и регламенты</h2>
 <div class="grid-2">
 <a
 
 href="https://fgos.ru/fgos/fgos-08-02-01-stroitelstvo-i-ekspluataciya-
-zdaniy-i-sooruzheniy-2/"
+zdaniy-i-sooruzheniy-2/" target="_blank" rel="noopener noreferrer"
 
-target="_blank"
-rel="noopener noreferrer"
-class="standard-link"
->
+class="standard-link">
+
 <span>ФГОС 08.02.01 «Строительство и эксплуатация зданий
 
 и сооружений»</span>
@@ -913,41 +886,31 @@ class="standard-link"
 <a
 
 href="https://classinform.ru/profstandarty/16.048-kamenshchik.html"
+target="_blank" rel="noopener noreferrer" class="standard-link">
 
-target="_blank"
-rel="noopener noreferrer"
-class="standard-link"
->
 <span>Профстандарт «Каменщик»</span>
 <span>></span>
 </a>
 <a
 
 href="https://classinform.ru/profstandarty/16.026-armaturshchik.html"
+target="_blank" rel="noopener noreferrer" class="standard-link">
 
-target="_blank"
-rel="noopener noreferrer"
-class="standard-link"
->
 <span>Профстандарт «Арматурщик»</span>
 <span>></span>
 </a>
 <a
 
 href="https://classinform.ru/profstandarty/16.044-betonshchik.html"
+target="_blank" rel="noopener noreferrer" class="standard-link">
 
-target="_blank"
-rel="noopener noreferrer"
-class="standard-link"
->
 <span>Профстандарт «Бетонщик»</span>
 <span>></span>
-
 </a>
 </div>
 </div>
+
 </section>
-<!-- 4. ДОСТИЖЕНИЯ -->
 <section id="achievements" class="section-view">
 <div class="section-header">
 <span class="header-code">// SEC_04 // ДОСТИЖЕНИЯ</span>
@@ -969,14 +932,9 @@ var(--ice-blue);">
 <img
 
 src="https://placehold.co/184x132/0d141f/9ec5e8?text=ДИПЛОМ+3+МЕСТО"
-alt="Диплом за 3 место в муниципальном конкурсе Лесная
+alt="Диплом за 3 место в муниципальном конкурсе Лесная дуплянка в
+номинации Дар Иремелю" class="achievement-thumb">
 
-дуплянка в номинации Дар Иремелю"
-class="achievement-thumb"
-
-onerror="this.src='https://placehold.co/184x132/0d141f/9ec5e8?text=DIP
-LOM_3'"
->
 <div>
 <span class="info-key">МУНИЦИПАЛЬНЫЙ КОНКУРС // 3
 
@@ -994,15 +952,9 @@ LOM_3'"
 <img
 
 src="https://placehold.co/184x132/0d141f/9ec5e8?text=ГРАМОТА+7+КЛ"
-alt="Грамота за хорошую учебу и за волю к победе 7
+alt="Грамота за хорошую учебу и за волю к победе 7 класс"
+class="achievement-thumb">
 
-класс"
-
-class="achievement-thumb"
-
-onerror="this.src='https://placehold.co/184x132/0d141f/9ec5e8?text=GRA
-MOTA_7'"
->
 <div>
 <span class="info-key">7 КЛАСС // УЧЕБА И ПОБЕДА</span>
 <p class="info-val mt-0.5">
@@ -1016,15 +968,10 @@ MOTA_7'"
 <img
 
 src="https://placehold.co/184x132/0d141f/9ec5e8?text=ГРАМОТА+8+КЛ"
-alt="Грамота за хорошую учебу, добросовестное отношение
+alt="Грамота за хорошую учебу, добросовестное отношение к труду,
+активное участие в жизни класса и лицея 8 класс"
+class="achievement-thumb">
 
-к труду, активное участие в жизни класса и лицея 8 класс"
-
-class="achievement-thumb"
-
-onerror="this.src='https://placehold.co/184x132/0d141f/9ec5e8?text=GRA
-MOTA_8'"
->
 <div>
 <span class="info-key">8 КЛАСС // УЧЕБА, ТРУД И
 
@@ -1042,17 +989,10 @@ MOTA_8'"
 <img
 
 src="https://placehold.co/184x132/0d141f/9ec5e8?text=ОБЪЕДИНЕНИЕ"
-alt="Грамота за активное участие в жизни детского
+alt="Грамота за активное участие в жизни детского объединения"
+class="achievement-thumb">
 
-объединения"
-
-class="achievement-thumb"
-
-onerror="this.src='https://placehold.co/184x132/0d141f/9ec5e8?text=GRA
-MOTA_ORG'"
->
 <div>
-
 <span class="info-key">ДЕТСКОЕ ОБЪЕДИНЕНИЕ</span>
 <p class="info-val mt-0.5">
 <strong>Грамота</strong> за активное участие в жизни
@@ -1066,15 +1006,9 @@ MOTA_ORG'"
 <img
 
 src="https://placehold.co/184x132/0d141f/9ec5e8?text=ДИПЛОМ+2+МЕСТО"
-alt="Диплом за 2 место в онлайн-акции Безопасный
+alt="Диплом за 2 место в онлайн-акции Безопасный интернет"
+class="achievement-thumb">
 
-интернет"
-
-class="achievement-thumb"
-
-onerror="this.src='https://placehold.co/184x132/0d141f/9ec5e8?text=DIP
-LOM_2'"
->
 <div>
 <span class="info-key">ОНЛАЙН-АКЦИЯ // 2 МЕСТО</span>
 <p class="info-val mt-0.5">
@@ -1085,9 +1019,9 @@ LOM_2'"
 </div>
 </div>
 </section>
-<!-- 5. КАРЬЕРА -->
 <section id="career" class="section-view">
 <div class="section-header">
+
 <span class="header-code">// SEC_05 // КАРЬЕРА</span>
 <div>
 <h1 class="section-heading">Карьера</h1>
@@ -1104,7 +1038,6 @@ var(--ice-blue);">
 </div>
 <div class="brutal-card">
 <p class="info-val">
-
 Специальность СПО 08.02.01 «Строительство и эксплуатация
 зданий и сооружений» (квалификация — техник) обладает высоким
 карьерным потенциалом благодаря устойчивому спросу в строительной
@@ -1150,6 +1083,7 @@ var(--ice-blue);">
 других CAD-программах.</li>
 
 </ul>
+
 </div>
 <div class="brutal-card">
 <h2 class="card-title">Примерная карьера моего роста</h2>
@@ -1195,7 +1129,6 @@ var(--ice-blue);">
 </div>
 </div>
 </section>
-<!-- 6. РЕКОМЕНДАЦИИ -->
 <section id="recommendations" class="section-view">
 <div class="section-header">
 <span class="header-code">// SEC_06 // РЕКОМЕНДАЦИИ</span>
@@ -1225,7 +1158,6 @@ var(--ice-blue);">
 var(--ice-blue);">
 
 Аюпова Роза Фахретдиновна
-
 </p>
 <p class="info-val mb-3">
 «Рахматуллин Рамазан проявляет ответственность,
@@ -1271,13 +1203,13 @@ var(--ice-blue);">
 эксплуатации и ремонту зданий и сооружений.
 
 </p>
+
 <span class="ice-tag">Слот производственной
 
 практики</span>
 </div>
 </div>
 </section>
-<!-- 7. КОНТАКТЫ -->
 <section id="contacts" class="section-view">
 <div class="section-header">
 <span class="header-code">// SEC_07 // КОНТАКТЫ</span>
@@ -1338,23 +1270,19 @@ text-decoration: underline;">
 <div class="qr-card">
 <a href="https://t.me/CIRPUCH" target="_blank"
 rel="noopener noreferrer" aria-label="QR-код Telegram @CIRPUCH">
+<img src="IMG_20261205_141441_309.png" alt="QR-код
 
-<img
-id="telegramQrImg"
-alt="QR-код Telegram @CIRPUCH"
-class="qr-graphic"
->
+Telegram @CIRPUCH" class="qr-graphic">
+
 </a>
 <div class="font-mono text-xs" style="color:
 
 var(--ice-blue);">@CIRPUCH</div>
 
-<a
-href="https://t.me/CIRPUCH"
-target="_blank"
-rel="noopener noreferrer"
-class="standard-link"
->
+<a href="https://t.me/CIRPUCH" target="_blank"
+
+rel="noopener noreferrer" class="standard-link">
+
 <span>Открыть https://t.me/CIRPUCH</span>
 <span>></span>
 </a>
@@ -1363,8 +1291,6 @@ class="standard-link"
 </div>
 </section>
 </main>
-<!-- Динамичная отслеживающая нижняя полоса («дно сайта»), плавно
-движущаяся вместе с экраном при scroll, resize и ResizeObserver -->
 <footer class="kinetic-bottom-bar" id="kineticBottomBar">
 <div class="kinetic-progress-line" aria-hidden="true">
 <div class="kinetic-progress-fill"
@@ -1383,282 +1309,14 @@ id="scrollProgressFill"></div>
 </footer>
 </div>
 <script>
-(function initTelegramQr() {
-const qrImg = document.getElementById('telegramQrImg');
-if (!qrImg) return;
-const svgQr = [
-'<svg xmlns="http://www.w3.org/2000/svg" width="240"
-
-height="268" viewBox="0 0 240 268">',
-
-'<rect width="240" height="268" fill="#ffffff"/>',
-'<rect x="20" y="20" width="56" height="56" fill="#05070a"/>',
-'<rect x="27" y="27" width="42" height="42" fill="#ffffff"/>',
-'<rect x="34" y="34" width="28" height="28" fill="#05070a"/>',
-'<rect x="164" y="20" width="56" height="56"
-
-fill="#05070a"/>',
-
-'<rect x="171" y="27" width="42" height="42"
-
-fill="#ffffff"/>',
-
-'<rect x="178" y="34" width="28" height="28"
-
-fill="#05070a"/>',
-
-'<rect x="20" y="164" width="56" height="56"
-
-fill="#05070a"/>',
-
-'<rect x="27" y="171" width="42" height="42"
-
-fill="#ffffff"/>',
-
-'<rect x="34" y="178" width="28" height="28"
-
-fill="#05070a"/>',
-
-'<rect x="86" y="20" width="8" height="8" fill="#05070a"/>',
-'<rect x="102" y="20" width="8" height="8" fill="#05070a"/>',
-'<rect x="118" y="20" width="8" height="8" fill="#05070a"/>',
-'<rect x="142" y="20" width="8" height="8" fill="#05070a"/>',
-'<rect x="86" y="36" width="16" height="8" fill="#05070a"/>',
-'<rect x="118" y="36" width="8" height="16" fill="#05070a"/>',
-'<rect x="134" y="44" width="16" height="8" fill="#05070a"/>',
-'<rect x="94" y="52" width="16" height="8" fill="#05070a"/>',
-'<rect x="126" y="60" width="24" height="8" fill="#05070a"/>',
-'<rect x="20" y="86" width="8" height="8" fill="#05070a"/>',
-'<rect x="36" y="86" width="8" height="8" fill="#05070a"/>',
-'<rect x="52" y="86" width="8" height="8" fill="#05070a"/>',
-'<rect x="68" y="86" width="8" height="8" fill="#05070a"/>',
-'<rect x="84" y="84" width="16" height="16" fill="#05070a"/>',
-'<rect x="110" y="86" width="16" height="8" fill="#05070a"/>',
-'<rect x="136" y="84" width="16" height="16"
-
-fill="#05070a"/>',
-
-'<rect x="164" y="86" width="16" height="8" fill="#05070a"/>',
-'<rect x="196" y="86" width="24" height="8" fill="#05070a"/>',
-'<rect x="28" y="102" width="16" height="8" fill="#05070a"/>',
-'<rect x="60" y="102" width="16" height="16"
-
-fill="#05070a"/>',
-
-'<rect x="164" y="102" width="16" height="16"
-
-fill="#05070a"/>',
-
-'<rect x="196" y="102" width="16" height="8"
-
-fill="#05070a"/>',
-
-'<rect x="20" y="118" width="16" height="8" fill="#05070a"/>',
-'<rect x="44" y="126" width="16" height="8" fill="#05070a"/>',
-'<rect x="164" y="126" width="24" height="8"
-
-fill="#05070a"/>',
-
-'<rect x="204" y="126" width="16" height="8"
-
-fill="#05070a"/>',
-
-'<rect x="28" y="142" width="24" height="8" fill="#05070a"/>',
-'<rect x="68" y="142" width="16" height="8" fill="#05070a"/>',
-'<rect x="156" y="142" width="16" height="8"
-
-fill="#05070a"/>',
-
-'<rect x="188" y="142" width="24" height="8"
-
-fill="#05070a"/>',
-
-'<rect x="92" y="164" width="16" height="8" fill="#05070a"/>',
-'<rect x="124" y="164" width="8" height="16"
-
-fill="#05070a"/>',
-
-'<rect x="148" y="164" width="16" height="8"
-
-fill="#05070a"/>',
-
-'<rect x="180" y="164" width="16" height="16"
-
-fill="#05070a"/>',
-
-'<rect x="204" y="172" width="16" height="8"
-
-fill="#05070a"/>',
-
-'<rect x="84" y="180" width="24" height="8" fill="#05070a"/>',
-'<rect x="116" y="188" width="24" height="8"
-
-fill="#05070a"/>',
-
-'<rect x="156" y="188" width="16" height="16"
-
-fill="#05070a"/>',
-
-'<rect x="196" y="188" width="24" height="8"
-
-fill="#05070a"/>',
-
-'<rect x="92" y="204" width="16" height="16"
-
-fill="#05070a"/>',
-
-'<rect x="132" y="204" width="16" height="8"
-
-fill="#05070a"/>',
-
-'<rect x="180" y="204" width="16" height="16"
-
-fill="#05070a"/>',
-
-'<rect x="204" y="212" width="16" height="8"
-
-fill="#05070a"/>',
-
-'<circle cx="120" cy="120" r="22" fill="#05070a"/>',
-'<polygon points="108,120 132,110 126,131 119,124"
-
-fill="#ffffff"/>',
-
-'<text x="120" y="250" fill="#05070a" font-family="Courier
-
-New, monospace" font-size="16" font-weight="bold"
-text-anchor="middle">@CIRPUCH</text>',
-
-'</svg>'
-].join('');
-qrImg.src = 'data:image/svg+xml;utf8,' +
-encodeURIComponent(svgQr);
-qrImg.addEventListener('error', function handleQrError() {
-if (qrImg.dataset.qrFallback !== '1') {
-qrImg.dataset.qrFallback = '1';
-qrImg.src = 'IMG_20261205_141441_309.png';
-}
-});
-})();
-
-(function initMediaSlots() {
-function svgDataUrl(svgText) {
-return 'data:image/svg+xml;utf8,' +
-
-encodeURIComponent(svgText.trim());
-}
-const sigilSilhouette = svgDataUrl([
-'<svg xmlns="http://www.w3.org/2000/svg" width="540"
-
-height="720" viewBox="0 0 540 720">',
-
-'<rect width="540" height="720" fill="#05070a"/>',
-'<rect x="18" y="18" width="504" height="684" fill="#0a0f17"
-
-stroke="#9ec5e8" stroke-width="2"/>',
-
-'<circle cx="270" cy="255" r="112" fill="none"
-stroke="#9ec5e8" stroke-width="1" stroke-dasharray="5 5"/>',
-
-'<polygon points="270,122 380,255 270,388 160,255" fill="none"
-
-stroke="#52779b" stroke-width="1.2"/>',
-
-'<circle cx="270" cy="242" r="66" fill="#0d141f"
-
-stroke="#d6ebff" stroke-width="2"/>',
-
-'<path d="M135 530 C135 405, 405 405, 405 530" fill="#0d141f"
-
-stroke="#d6ebff" stroke-width="2"/>',
-
-'<line x1="270" y1="54" x2="270" y2="176" stroke="#9ec5e8"
-
-stroke-width="1.5"/>',
-
-'<text x="270" y="585" fill="#d6ebff" font-family="Courier
-
-New, monospace" font-size="18" font-weight="bold"
-text-anchor="middle">РАХМАТУЛЛИН РАМАЗАН</text>',
-
-'<text x="270" y="616" fill="#9ec5e8" font-family="Courier
-New, monospace" font-size="15" text-anchor="middle">СЗ-245/б //
-ЮУрГТК</text>',
-
-'<text x="270" y="646" fill="#52779b" font-family="Courier
-New, monospace" font-size="12" text-anchor="middle">08.02.01 //
-ЧЕЛЯБИНСК</text>',
-'</svg>'
-].join(''));
-const collegeFallbackSvg = svgDataUrl([
-'<svg xmlns="http://www.w3.org/2000/svg" width="200"
-
-height="120" viewBox="0 0 200 120">',
-
-'<rect width="200" height="120" fill="#0a0f17"/>',
-'<polygon points="100,12 38,76 162,76" fill="none"
-
-stroke="#9ec5e8" stroke-width="2.5"/>',
-
-'<line x1="58" y1="54" x2="142" y2="54" stroke="#9ec5e8"
-
-stroke-width="2"/>',
-
-'<text x="100" y="102" fill="#d6ebff" font-family="Courier
-
-New, monospace" font-size="22" font-weight="bold"
-text-anchor="middle">ЮУрГТК</text>',
-
-'</svg>'
-].join(''));
-
-document.querySelectorAll('.js-college-logo').forEach((logo) =>
-{
-
-logo.addEventListener('error', function handleLogoError() {
-if (logo.dataset.logoFallback !== '1') {
-logo.dataset.logoFallback = '1';
-logo.src = collegeFallbackSvg;
-}
-});
-});
-const primaryDriveUrl =
-'https://drive.google.com/uc?export=view&id=1k-pvHayqv3jTkDfiR8ijvFUfz
-r-NHiIc';
-const fallbackDriveUrl =
-'https://lh3.googleusercontent.com/d/1k-pvHayqv3jTkDfiR8ijvFUfzr-NHiIc
-';
-document.querySelectorAll('.js-drive-media').forEach((mediaEl)
-=> {
-
-mediaEl.src = primaryDriveUrl;
-mediaEl.addEventListener('error', function handleMediaError()
-
-{
-
-try {
-const stage = mediaEl.dataset.stage || '0';
-if (stage === '0') {
-mediaEl.dataset.stage = '1';
-mediaEl.src = fallbackDriveUrl;
-} else if (stage === '1') {
-mediaEl.dataset.stage = '2';
-mediaEl.src = sigilSilhouette;
-}
-} catch (err) {
-mediaEl.src = sigilSilhouette;
-}
-});
-});
-})();
 (function initKineticBottomBar() {
 const bar = document.getElementById('kineticBottomBar');
 const shell = document.getElementById('embedShell');
 const progressFill =
 document.getElementById('scrollProgressFill');
+
 const telemetry = document.getElementById('kineticTelemetry');
 if (!bar || !shell) return;
-
 let targetOffsetY = 0;
 let currentOffsetY = 0;
 let rafId = null;
@@ -1695,35 +1353,36 @@ Math.max(Math.min(delta * -0.15, 6), -6);
 targetOffsetY = Number(wave.toFixed(2));
 const percent = Math.round(ratio * 100);
 if (progressFill) {
-progressFill.style.width = `${percent}%`;
+progressFill.style.width = percent + "%";
 }
 if (telemetry) {
-telemetry.textContent = `ПРОКРУТКА: ${percent}% //
-ОБЛАСТЬ: Math. round(viewportW)×{Math.round(viewportH)}PX`;
-
+telemetry.textContent = "ПРОКРУТКА: " + percent + "% //
+ОБЛАСТЬ: " + Math.round(viewportW) + "×" + Math.round(viewportH) +
+"PX";
 }
 scheduleAnimation();
 } catch (err) {
-console.error('Ошибка расчёта положения нижней панели:',
+console.error("Ошибка расчёта положения нижней панели:",
 
 err);
 }
+
 }
 function stepMotion() {
 const diff = targetOffsetY - currentOffsetY;
 currentOffsetY += diff * 0.16;
-
 if (Math.abs(diff) < 0.08) {
 currentOffsetY = targetOffsetY;
-bar.style.setProperty('--kinetic-offset-y',
+bar.style.setProperty("--kinetic-offset-y", currentOffsetY +
 
-`${currentOffsetY}px`);
+"px");
+
 rafId = null;
 return;
 }
-bar.style.setProperty('--kinetic-offset-y',
+bar.style.setProperty("--kinetic-offset-y",
 
-`${currentOffsetY.toFixed(2)}px`);
+currentOffsetY.toFixed(2) + "px");
 
 rafId = window.requestAnimationFrame(stepMotion);
 }
@@ -1732,12 +1391,12 @@ if (!rafId) {
 rafId = window.requestAnimationFrame(stepMotion);
 }
 }
-window.addEventListener('scroll', computeMetrics, { passive:
+window.addEventListener("scroll", computeMetrics, { passive:
 true });
-window.addEventListener('resize', computeMetrics, { passive:
+window.addEventListener("resize", computeMetrics, { passive:
 true });
-if (typeof ResizeObserver === 'function') {
-const observer = new ResizeObserver(() => {
+if (typeof ResizeObserver === "function") {
+const observer = new ResizeObserver(function () {
 computeMetrics();
 });
 observer.observe(shell);
@@ -1746,39 +1405,41 @@ observer.observe(document.body);
 computeMetrics();
 })();
 (function initTabs() {
-const tabButtons = document.querySelectorAll('.tab-btn');
-const sectionViews = document.querySelectorAll('.section-view');
-const shell = document.getElementById('embedShell');
+const tabButtons = document.querySelectorAll(".tab-btn");
+const sectionViews = document.querySelectorAll(".section-view");
+const shell = document.getElementById("embedShell");
 function selectSection(sectionId, btn) {
 try {
+
 if (!sectionId) return;
 const targetSection = document.getElementById(sectionId);
 if (!targetSection) return;
-sectionViews.forEach((sec) =>
-
-sec.classList.remove('active'));
-
-tabButtons.forEach((b) => b.classList.remove('active'));
-targetSection.classList.add('active');
+sectionViews.forEach(function (sec) {
+sec.classList.remove("active");
+});
+tabButtons.forEach(function (b) {
+b.classList.remove("active");
+});
+targetSection.classList.add("active");
 const activeBtn = btn ||
 
-document.querySelector(`.tab-btn[data-section="${sectionId}"]`);
+document.querySelector('.tab-btn[data-section="' + sectionId + '"]');
 
 if (activeBtn) {
-activeBtn.classList.add('active');
+activeBtn.classList.add("active");
 }
-if (shell && typeof shell.scrollIntoView === 'function') {
-shell.scrollIntoView({ behavior: 'smooth', block:
+if (shell && typeof shell.scrollIntoView === "function") {
+shell.scrollIntoView({ behavior: "smooth", block:
 
-'nearest' });
+"nearest" });
 }
 } catch (err) {
-console.error('Ошибка переключения раздела:', err);
+console.error("Ошибка переключения раздела:", err);
 }
 }
-tabButtons.forEach((btn) => {
-btn.addEventListener('click', () => {
-const id = btn.getAttribute('data-section');
+tabButtons.forEach(function (btn) {
+btn.addEventListener("click", function () {
+const id = btn.getAttribute("data-section");
 selectSection(id, btn);
 });
 });
