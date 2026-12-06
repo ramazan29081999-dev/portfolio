@@ -2,8 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,
-initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Рахматуллин Рамазан // СЗ-245/б // ЮУрГТК</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <style>
@@ -16,11 +15,9 @@ initial-scale=1.0">
 --ice-dim: #52779b;
 --border-color: #2b4259;
 --font-mono: 'Courier New', Courier, monospace;
---font-sans: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial,
-sans-serif;
+--font-sans: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
 * {
-
 box-sizing: border-box;
 margin: 0;
 padding: 0;
@@ -35,15 +32,11 @@ color: var(--ice-light);
 font-family: var(--font-sans);
 line-height: 1.45;
 background-image:
-linear-gradient(to right, rgba(158, 197, 232, 0.035) 1px,
-
-transparent 1px),
-
-linear-gradient(to bottom, rgba(158, 197, 232, 0.035) 1px,
-
-transparent 1px);
+linear-gradient(to right, rgba(158, 197, 232, 0.035) 1px, transparent 1px),
+linear-gradient(to bottom, rgba(158, 197, 232, 0.035) 1px, transparent 1px);
 background-size: 32px 32px;
 }
+
 .embed-shell {
 width: 100%;
 max-width: 100%;
@@ -68,7 +61,6 @@ animation: sigilSpin 120s linear infinite;
 from { transform: translate(-50%, -50%) rotate(0deg); }
 to { transform: translate(-50%, -50%) rotate(360deg); }
 }
-
 .top-nav {
 position: sticky;
 top: 0;
@@ -88,6 +80,7 @@ width: 100%;
 display: flex;
 flex-wrap: wrap;
 align-items: center;
+
 justify-content: space-between;
 gap: 0.6rem;
 }
@@ -112,7 +105,6 @@ align-items: center;
 justify-content: center;
 overflow: hidden;
 flex-shrink: 0;
-
 }
 .logo-frame img {
 width: 100%;
@@ -132,6 +124,7 @@ justify-content: flex-end;
 justify-content: flex-start;
 }
 }
+
 .tab-btn {
 background-color: var(--bg-panel);
 color: var(--ice-blue);
@@ -142,8 +135,7 @@ font-size: clamp(0.68rem, 0.82vw, 0.78rem);
 text-transform: uppercase;
 letter-spacing: 0.06em;
 cursor: pointer;
-transition: background-color 0.14s ease, color 0.14s ease,
-border-color 0.14s ease;
+transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
 }
 .tab-btn:hover {
 border-color: var(--ice-blue);
@@ -155,7 +147,6 @@ background-color: var(--ice-blue);
 color: var(--bg-black);
 border-color: var(--ice-blue);
 font-weight: 700;
-
 }
 .stage-main {
 position: relative;
@@ -175,6 +166,7 @@ display: none;
 width: 100%;
 animation: viewIn 0.18s ease-out;
 }
+
 .section-view.active {
 display: flex;
 flex-direction: column;
@@ -197,7 +189,6 @@ align-items: center;
 justify-content: space-between;
 gap: 0.65rem;
 }
-
 .header-code {
 position: absolute;
 top: -0.58rem;
@@ -219,6 +210,7 @@ letter-spacing: 0.1em;
 color: var(--ice-light);
 }
 .ice-tag {
+
 font-family: var(--font-mono);
 font-size: 0.7rem;
 text-transform: uppercase;
@@ -241,7 +233,6 @@ border-color: var(--ice-blue);
 }
 .card-title {
 font-family: var(--font-mono);
-
 font-size: clamp(0.84rem, 1.05vw, 0.98rem);
 font-weight: 700;
 text-transform: uppercase;
@@ -262,6 +253,7 @@ gap: 0.85rem;
 grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 }
+
 .grid-3 {
 display: grid;
 width: 100%;
@@ -284,7 +276,6 @@ gap: 0.85rem;
 grid-template-columns: minmax(210px, 265px) minmax(0, 1fr);
 }
 }
-
 .media-frame {
 width: 100%;
 max-height: 290px;
@@ -305,6 +296,7 @@ display: block;
 position: absolute;
 top: 0.35rem;
 left: 0.35rem;
+
 z-index: 2;
 background-color: rgba(5, 7, 10, 0.92);
 color: var(--ice-light);
@@ -328,7 +320,6 @@ color: var(--ice-light);
 max-height: 42px;
 width: auto;
 object-fit: contain;
-
 border: 1px solid var(--border-color);
 background-color: var(--bg-panel);
 padding: 0.2rem 0.4rem;
@@ -348,6 +339,7 @@ gap: 0.12rem;
 border-bottom: none;
 }
 .info-key {
+
 font-family: var(--font-mono);
 font-size: 0.68rem;
 text-transform: uppercase;
@@ -370,7 +362,6 @@ margin-bottom: 0.45rem;
 font-size: 0.89rem;
 color: var(--ice-light);
 }
-
 .bullet-list li:last-child {
 margin-bottom: 0;
 }
@@ -391,6 +382,7 @@ background-color: var(--bg-panel);
 border: 1px solid var(--border-color);
 padding: 0.75rem 0.95rem;
 }
+
 @media (min-width: 580px) {
 .achievement-box {
 grid-template-columns: 92px 1fr;
@@ -413,7 +405,6 @@ display: flex;
 flex-direction: column;
 gap: 0.6rem;
 }
-
 .career-item {
 position: relative;
 background-color: var(--bg-panel);
@@ -434,6 +425,7 @@ transform: rotate(45deg);
 .career-period {
 font-family: var(--font-mono);
 font-size: 0.78rem;
+
 font-weight: 700;
 color: var(--ice-blue);
 letter-spacing: 0.06em;
@@ -457,7 +449,6 @@ transition: background-color 0.14s ease, color 0.14s ease;
 }
 .standard-link:hover {
 background-color: var(--ice-blue);
-
 color: var(--bg-black);
 font-weight: 700;
 }
@@ -479,6 +470,7 @@ max-height: 220px;
 object-fit: contain;
 border: 2px solid var(--ice-blue);
 background-color: #141517;
+
 display: block;
 }
 .kinetic-bottom-bar {
@@ -502,7 +494,6 @@ background-color: rgba(158, 197, 232, 0.14);
 position: relative;
 overflow: hidden;
 }
-
 .kinetic-progress-fill {
 height: 100%;
 width: var(--scroll-progress, 0%);
@@ -523,6 +514,7 @@ color: var(--ice-light);
 }
 @media (min-width: 768px) {
 .kinetic-bar-inner {
+
 padding: 0.6rem 1.4rem;
 }
 }
@@ -532,11 +524,10 @@ color: var(--ice-blue);
 </style>
 </head>
 <body>
-<svg class="sigil-bg" viewBox="0 0 240 240" fill="none"
-stroke="#9ec5e8" stroke-width="1" aria-hidden="true">
-<polygon points="120,10 144,82 220,62 162,116 230,120 162,124
-220,178 144,158 120,230 96,158 20,178 78,124 10,120 78,116 20,62
-96,82"/>
+<svg class="sigil-bg" viewBox="0 0 240 240" fill="none" stroke="#9ec5e8" stroke-width="1"
+aria-hidden="true">
+<polygon points="120,10 144,82 220,62 162,116 230,120 162,124 220,178 144,158 120,230
+96,158 20,178 78,124 10,120 78,116 20,62 96,82"/>
 <polygon points="120,38 192,120 120,202 48,120"/>
 <circle cx="120" cy="120" r="56" stroke-dasharray="5 5"/>
 <line x1="120" y1="15" x2="120" y2="225"/>
@@ -546,36 +537,21 @@ stroke="#9ec5e8" stroke-width="1" aria-hidden="true">
 <header class="top-nav">
 <div class="top-nav-row">
 <div class="brand-unit">
-
 <span class="logo-frame">
-<img src="Logo-YUUrGTK-200.png" alt="Логотип ЮУрГТК">
+<img class="js-college-logo" alt="Логотип ЮУрГТК">
 </span>
 <span>ЮУрГТК // СЗ-245/б</span>
 </div>
 <nav class="nav-tabs" aria-label="Навигация по разделам">
-<button type="button" class="tab-btn active"
-
-data-section="home">Главная</button>
-
-<button type="button" class="tab-btn"
-
-data-section="resume">Резюме</button>
-
-<button type="button" class="tab-btn"
-
-data-section="study">Обучение</button>
-
+<button type="button" class="tab-btn active" data-section="home">Главная</button>
+<button type="button" class="tab-btn" data-section="resume">Резюме</button>
+<button type="button" class="tab-btn" data-section="study">Обучение</button>
 <button type="button" class="tab-btn"
 data-section="achievements">Достижения</button>
-<button type="button" class="tab-btn"
-
-data-section="career">Карьера</button>
-
+<button type="button" class="tab-btn" data-section="career">Карьера</button>
 <button type="button" class="tab-btn"
 data-section="recommendations">Рекомендации</button>
-<button type="button" class="tab-btn"
-data-section="contacts">Контакты</button>
-
+<button type="button" class="tab-btn" data-section="contacts">Контакты</button>
 </nav>
 </div>
 </header>
@@ -583,20 +559,14 @@ data-section="contacts">Контакты</button>
 <section id="home" class="section-view active">
 <div class="section-header">
 <span class="header-code">// SEC_01 // ГЛАВНАЯ</span>
-<div class="flex flex-wrap items-center gap-3">
-<img class="college-logo-img" src="Logo-YUUrGTK-200.png"
 
-alt="Логотип ЮУрГТК">
+<div class="flex flex-wrap items-center gap-3">
+<img class="js-college-logo college-logo-img" alt="Логотип ЮУрГТК">
 <div>
 <h1 class="section-heading">Рахматуллин Рамазан</h1>
-<p class="font-mono text-xs mt-0.5" style="color:
-
-var(--ice-blue);">
-
-Студент // ГБПОУ «Южно-Уральский государственный
-
-технический колледж» (ЮУрГТК)
-
+<p class="font-mono text-xs mt-0.5" style="color: var(--ice-blue);">
+Студент // ГБПОУ «Южно-Уральский государственный технический колледж»
+(ЮУрГТК)
 </p>
 </div>
 </div>
@@ -606,56 +576,37 @@ var(--ice-blue);">
 <div class="brutal-card">
 <h2 class="card-title">ID // 08.02.01</h2>
 <div class="media-frame">
-
 <span class="media-badge">[SIGIL // 01]</span>
-<img
-
-src="https://drive.google.com/uc?export=view&id=1k-pvHayqv3jTkDfiR8ijv
-FUfzr-NHiIc" alt="Рахматуллин Рамазан — СЗ-245/б">
-
+<img class="js-drive-media" alt="Рахматуллин Рамазан — СЗ-245/б">
 </div>
 <div class="media-sub">
-<div class="font-bold">РАХМАТУЛЛИН РАМАЗАН //
-
-СЗ-245/б</div>
-
-<div style="color: var(--ice-blue);">ЮУрГТК // Г.
-
-ЧЕЛЯБИНСК</div>
+<div class="font-bold">РАХМАТУЛЛИН РАМАЗАН // СЗ-245/б</div>
+<div style="color: var(--ice-blue);">ЮУрГТК // Г. ЧЕЛЯБИНСК</div>
 </div>
 </div>
 <div class="brutal-card">
-<h2 class="card-title">Сведения о студенте и
-
-специальности</h2>
-
+<h2 class="card-title">Сведения о студенте и специальности</h2>
 <ul class="info-list">
 <li class="info-row">
 <span class="info-key">ФИО</span>
-<span class="info-val">Рахматуллин Рамазан
-
-Ильдарович</span>
+<span class="info-val">Рахматуллин Рамазан Ильдарович</span>
 </li>
 <li class="info-row">
 <span class="info-key">Учебное заведение</span>
-<span class="info-val">ГБПОУ «Южно-Уральский
-государственный технический колледж» (ЮУрГТК), г. Челябинск</span>
-
+<span class="info-val">ГБПОУ «Южно-Уральский государственный технический
+колледж» (ЮУрГТК), г. Челябинск</span>
 </li>
 <li class="info-row">
 <span class="info-key">Группа и квалификация</span>
-<span class="info-val">Группа СЗ-245/б //
-Специальность 08.02.01 «Строительство и эксплуатация зданий и
-сооружений» // Квалификация: «Техник»</span>
-
+<span class="info-val">Группа СЗ-245/б // Специальность 08.02.01
+«Строительство и эксплуатация зданий и сооружений» // Квалификация: «Техник»</span>
 </li>
 <li class="info-row">
 <span class="info-key">Срок обучения</span>
-<span class="info-val">2025–2029 гг. (3 года 10
-
-месяцев)</span>
+<span class="info-val">2025–2029 гг. (3 года 10 месяцев)</span>
 </li>
 </ul>
+
 </div>
 </div>
 </section>
@@ -663,14 +614,8 @@ FUfzr-NHiIc" alt="Рахматуллин Рамазан — СЗ-245/б">
 <div class="section-header">
 <span class="header-code">// SEC_02 // РЕЗЮМЕ</span>
 <div>
-<h1 class="section-heading">Резюме // Рахматуллин Рамазан
-
-Ильдарович</h1>
-
-<p class="font-mono text-xs mt-0.5" style="color:
-
-var(--ice-blue);">
-
+<h1 class="section-heading">Резюме // Рахматуллин Рамазан Ильдарович</h1>
+<p class="font-mono text-xs mt-0.5" style="color: var(--ice-blue);">
 Будущий техник-строитель // Специальность 08.02.01
 </p>
 </div>
@@ -678,33 +623,18 @@ var(--ice-blue);">
 </div>
 <div class="lead-grid">
 <div class="brutal-card">
-<h2 class="card-title">РАХМАТУЛЛИН РАМАЗАН //
-
-СЗ-245/б</h2>
-
+<h2 class="card-title">РАХМАТУЛЛИН РАМАЗАН // СЗ-245/б</h2>
 <div class="media-frame">
 <span class="media-badge">[SIGIL // 02]</span>
-<img
-
-src="https://drive.google.com/uc?export=view&id=1k-pvHayqv3jTkDfiR8ijv
-FUfzr-NHiIc" alt="Рахматуллин Рамазан Ильдарович // СЗ-245/б">
-
+<img class="js-drive-media" alt="Рахматуллин Рамазан Ильдарович // СЗ-245/б">
 </div>
 <div class="media-sub">
-<div class="font-bold">РАХМАТУЛЛИН РАМАЗАН
-
-ИЛЬДАРОВИЧ</div>
-
-<div style="color: var(--ice-blue);">ТЕХНИК-СТРОИТЕЛЬ //
-
-СЗ-245/б</div>
+<div class="font-bold">РАХМАТУЛЛИН РАМАЗАН ИЛЬДАРОВИЧ</div>
+<div style="color: var(--ice-blue);">ТЕХНИК-СТРОИТЕЛЬ // СЗ-245/б</div>
 </div>
 </div>
 <div class="brutal-card">
-<h2 class="card-title">Контактные данные, опыт и
-
-интересы</h2>
-
+<h2 class="card-title">Контактные данные, опыт и интересы</h2>
 <ul class="info-list">
 <li class="info-row">
 <span class="info-key">Телефон</span>
@@ -712,35 +642,27 @@ FUfzr-NHiIc" alt="Рахматуллин Рамазан Ильдарович // 
 </li>
 <li class="info-row">
 <span class="info-key">Электронная почта</span>
-<span
-
-class="info-val">ramazan29081999@gmail.com</span>
-
+<span class="info-val">ramazan29081999@gmail.com</span>
 </li>
 <li class="info-row">
 <span class="info-key">VK</span>
 <span class="info-val">
-<a href="https://vk.ru/id609212173" target="_blank"
+<a href="https://vk.ru/id609212173" target="_blank" rel="noopener noreferrer"
 
-rel="noopener noreferrer" style="color: var(--ice-blue);
-text-decoration: underline;">
+style="color: var(--ice-blue); text-decoration: underline;">
 
 https://vk.ru/id609212173
 </a>
-
 </span>
+
 </li>
 <li class="info-row">
 <span class="info-key">Опыт работы</span>
-<span class="info-val">На данный момент
-
-отсутствует</span>
+<span class="info-val">На данный момент отсутствует</span>
 </li>
 <li class="info-row">
 <span class="info-key">Интересы</span>
-<span class="info-val">Рисование, 3D-Моделирование,
-
-Миниатюры</span>
+<span class="info-val">Рисование, 3D-Моделирование, Миниатюры</span>
 </li>
 </ul>
 </div>
@@ -749,22 +671,15 @@ https://vk.ru/id609212173
 <div class="brutal-card">
 <h2 class="card-title">Образование</h2>
 <ul class="bullet-list">
-<li><strong>МБОУ лицей No3 г. Учалы</strong> МР
-Учалинский район РБ, 2016–2025 гг. (аттестат об общем среднем
-образовании).</li>
-
-<li><strong>ГБПОУ «Южно-Уральский государственный
-технический колледж» (ЮУрГТК)</strong>, 2025–2029 гг. (специальность
-08.02.01 «Строительство и эксплуатация зданий и сооружений»,
-квалификация «Техник»).</li>
-
+<li><strong>МБОУ лицей No3 г. Учалы</strong> МР Учалинский район РБ,
+2016–2025 гг. (аттестат об общем среднем образовании).</li>
+<li><strong>ГБПОУ «Южно-Уральский государственный технический колледж»
+(ЮУрГТК)</strong>, 2025–2029 гг. (специальность 08.02.01 «Строительство и эксплуатация
+зданий и сооружений», квалификация «Техник»).</li>
 </ul>
 </div>
 <div class="brutal-card">
-<h2 class="card-title">Положительные качества и
-
-профессии</h2>
-
+<h2 class="card-title">Положительные качества и профессии</h2>
 <p class="info-key mb-1.5">Положительные качества</p>
 <div class="flex flex-wrap gap-1.5 mb-3">
 <span class="ice-tag">Трудолюбие</span>
@@ -775,38 +690,25 @@ https://vk.ru/id609212173
 <span class="ice-tag">Гибкость и адаптивность</span>
 <span class="ice-tag">Стойкость</span>
 </div>
-<p class="info-key mb-1.5">Рабочие профессии
-
-(будущему)</p>
-
+<p class="info-key mb-1.5">Рабочие профессии (будущему)</p>
 <div class="flex flex-wrap gap-1.5">
 <span class="ice-tag">Каменщик</span>
 <span class="ice-tag">Арматурщик</span>
-
 <span class="ice-tag">Бетонщик</span>
 </div>
 </div>
 </div>
 </section>
 <section id="study" class="section-view">
+
 <div class="section-header">
 <span class="header-code">// SEC_03 // ОБУЧЕНИЕ</span>
 <div class="flex flex-wrap items-center gap-3">
-<img class="college-logo-img" src="Logo-YUUrGTK-200.png"
-
-alt="Логотип ЮУрГТК">
+<img class="js-college-logo college-logo-img" alt="Логотип ЮУрГТК">
 <div>
-<h1 class="section-heading">Обучение // Специальность
-
-08.02.01</h1>
-
-<p class="font-mono text-xs mt-0.5" style="color:
-
-var(--ice-blue);">
-
-Срок обучения: 3 года 10 месяцев (2025–2029 гг.) //
-
-Квалификация: «Техник»
+<h1 class="section-heading">Обучение // Специальность 08.02.01</h1>
+<p class="font-mono text-xs mt-0.5" style="color: var(--ice-blue);">
+Срок обучения: 3 года 10 месяцев (2025–2029 гг.) // Квалификация: «Техник»
 </p>
 </div>
 </div>
@@ -816,310 +718,201 @@ var(--ice-blue);">
 <div class="brutal-card">
 <h2 class="card-title">Виды деятельности</h2>
 <ul class="bullet-list">
-<li><strong>Проектирование:</strong> разработка
-
-чертежей, подбор конструкций и расчет смет.</li>
-
-<li><strong>Строительство:</strong> руководство
-строительно-монтажными работами на объекте и контроль их
-качества.</li>
-
-<li><strong>Управление:</strong> организация работы
-
-строительных бригад и участков.</li>
-
-<li><strong>Эксплуатация:</strong> техническое
-обслуживание, осмотр, ремонт и реконструкция готовых зданий.</li>
-<li><strong>Рабочая профессия:</strong> выполнение
-базовых строительных или отделочных работ (каменщик, арматурщик,
-бетонщик).</li>
+<li><strong>Проектирование:</strong> разработка чертежей, подбор конструкций и
+расчет смет.</li>
+<li><strong>Строительство:</strong> руководство строительно-монтажными
+работами на объекте и контроль их качества.</li>
+<li><strong>Управление:</strong> организация работы строительных бригад и
+участков.</li>
+<li><strong>Эксплуатация:</strong> техническое обслуживание, осмотр, ремонт и
+реконструкция готовых зданий.</li>
+<li><strong>Рабочая профессия:</strong> выполнение базовых строительных или
+отделочных работ (каменщик, арматурщик, бетонщик).</li>
 </ul>
 </div>
 <div class="brutal-card">
 <h2 class="card-title">Формируемый практический опыт</h2>
 <ul class="bullet-list">
 <li>Подбор строительных конструкций и материалов</li>
-
 <li>Разработка архитектурно-строительных чертежей</li>
-<li>Выполнение расчетов и проектирование строительных
-
-конструкций и оснований</li>
-
-<li>Выполнение технологических процессов при
-
-строительстве, эксплуатации и реконструкции зданий и сооружений</li>
-
-<li>Организация работы строительной площадки и
-
-производственных участков</li>
-
-<li>Контроль качества строительно-монтажных и
-
-отделочных работ</li>
-
-<li>Диагностика технического состояния и организация
-
-технической эксплуатации зданий и сооружений</li>
-
-<li>Руководство деятельностью структурных подразделений
-
-на производстве</li>
+<li>Выполнение расчетов и проектирование строительных конструкций и
+оснований</li>
+<li>Выполнение технологических процессов при строительстве, эксплуатации и
+реконструкции зданий и сооружений</li>
+<li>Организация работы строительной площадки и производственных
+участков</li>
+<li>Контроль качества строительно-монтажных и отделочных работ</li>
+<li>Диагностика технического состояния и организация технической эксплуатации
+зданий и сооружений</li>
+<li>Руководство деятельностью структурных подразделений на производстве</li>
 </ul>
 </div>
+
 </div>
 <div class="brutal-card">
 <h2 class="card-title">Стандарты и регламенты</h2>
 <div class="grid-2">
 <a
-
-href="https://fgos.ru/fgos/fgos-08-02-01-stroitelstvo-i-ekspluataciya-
-zdaniy-i-sooruzheniy-2/" target="_blank" rel="noopener noreferrer"
-
-class="standard-link">
-
-<span>ФГОС 08.02.01 «Строительство и эксплуатация зданий
-
-и сооружений»</span>
-
+href="https://fgos.ru/fgos/fgos-08-02-01-stroitelstvo-i-ekspluataciya-zdaniy-i-sooruzheniy-2/"
+target="_blank" rel="noopener noreferrer" class="standard-link">
+<span>ФГОС 08.02.01 «Строительство и эксплуатация зданий и
+сооружений»</span>
 <span>></span>
 </a>
-<a
-
-href="https://classinform.ru/profstandarty/16.048-kamenshchik.html"
-target="_blank" rel="noopener noreferrer" class="standard-link">
-
+<a href="https://classinform.ru/profstandarty/16.048-kamenshchik.html" target="_blank"
+rel="noopener noreferrer" class="standard-link">
 <span>Профстандарт «Каменщик»</span>
 <span>></span>
 </a>
-<a
-
-href="https://classinform.ru/profstandarty/16.026-armaturshchik.html"
-target="_blank" rel="noopener noreferrer" class="standard-link">
-
+<a href="https://classinform.ru/profstandarty/16.026-armaturshchik.html" target="_blank"
+rel="noopener noreferrer" class="standard-link">
 <span>Профстандарт «Арматурщик»</span>
 <span>></span>
 </a>
-<a
-
-href="https://classinform.ru/profstandarty/16.044-betonshchik.html"
-target="_blank" rel="noopener noreferrer" class="standard-link">
-
+<a href="https://classinform.ru/profstandarty/16.044-betonshchik.html" target="_blank"
+rel="noopener noreferrer" class="standard-link">
 <span>Профстандарт «Бетонщик»</span>
 <span>></span>
 </a>
 </div>
 </div>
-
 </section>
 <section id="achievements" class="section-view">
 <div class="section-header">
 <span class="header-code">// SEC_04 // ДОСТИЖЕНИЯ</span>
 <div>
 <h1 class="section-heading">Достижения</h1>
-<p class="font-mono text-xs mt-0.5" style="color:
-
-var(--ice-blue);">
-
-Дипломы и грамоты за конкурсы, акции и учебную
-
-активность
+<p class="font-mono text-xs mt-0.5" style="color: var(--ice-blue);">
+Дипломы и грамоты за конкурсы, акции и учебную активность
 </p>
 </div>
 <span class="ice-tag">5 НАГРАД</span>
 </div>
 <div class="grid-2">
 <div class="achievement-box">
-<img
-
-src="https://placehold.co/184x132/0d141f/9ec5e8?text=ДИПЛОМ+3+МЕСТО"
-alt="Диплом за 3 место в муниципальном конкурсе Лесная дуплянка в
-номинации Дар Иремелю" class="achievement-thumb">
+<img src="https://placehold.co/184x132/0d141f/9ec5e8?text=ДИПЛОМ+3+МЕСТО"
+alt="Диплом за 3 место в муниципальном конкурсе Лесная дуплянка в номинации Дар
+Иремелю" class="achievement-thumb">
 
 <div>
-<span class="info-key">МУНИЦИПАЛЬНЫЙ КОНКУРС // 3
-
-МЕСТО</span>
-
+<span class="info-key">МУНИЦИПАЛЬНЫЙ КОНКУРС // 3 МЕСТО</span>
 <p class="info-val mt-0.5">
-<strong>Диплом за 3 место</strong> в муниципальном
-
-конкурсе «Лесная дуплянка» в номинации «Дар Иремелю».
-
+<strong>Диплом за 3 место</strong> в муниципальном конкурсе «Лесная
+дуплянка» в номинации «Дар Иремелю».
 </p>
 </div>
 </div>
 <div class="achievement-box">
-<img
-
-src="https://placehold.co/184x132/0d141f/9ec5e8?text=ГРАМОТА+7+КЛ"
-alt="Грамота за хорошую учебу и за волю к победе 7 класс"
-class="achievement-thumb">
-
+<img src="https://placehold.co/184x132/0d141f/9ec5e8?text=ГРАМОТА+7+КЛ"
+alt="Грамота за хорошую учебу и за волю к победе 7 класс" class="achievement-thumb">
 <div>
 <span class="info-key">7 КЛАСС // УЧЕБА И ПОБЕДА</span>
 <p class="info-val mt-0.5">
-<strong>Грамота</strong> за хорошую учебу и за волю к
-
-победе (7 класс).
+<strong>Грамота</strong> за хорошую учебу и за волю к победе (7 класс).
 </p>
 </div>
 </div>
 <div class="achievement-box">
-<img
-
-src="https://placehold.co/184x132/0d141f/9ec5e8?text=ГРАМОТА+8+КЛ"
-alt="Грамота за хорошую учебу, добросовестное отношение к труду,
-активное участие в жизни класса и лицея 8 класс"
-class="achievement-thumb">
-
+<img src="https://placehold.co/184x132/0d141f/9ec5e8?text=ГРАМОТА+8+КЛ"
+alt="Грамота за хорошую учебу, добросовестное отношение к труду, активное участие в
+жизни класса и лицея 8 класс" class="achievement-thumb">
 <div>
-<span class="info-key">8 КЛАСС // УЧЕБА, ТРУД И
-
-АКТИВНОСТЬ</span>
-
+<span class="info-key">8 КЛАСС // УЧЕБА, ТРУД И АКТИВНОСТЬ</span>
 <p class="info-val mt-0.5">
-<strong>Грамота</strong> за хорошую учебу,
-
-добросовестное отношение к труду, активное участие в жизни класса и
-лицея (8 класс).
+<strong>Грамота</strong> за хорошую учебу, добросовестное отношение к труду,
+активное участие в жизни класса и лицея (8 класс).
 </p>
 </div>
 </div>
 <div class="achievement-box">
-<img
-
-src="https://placehold.co/184x132/0d141f/9ec5e8?text=ОБЪЕДИНЕНИЕ"
+<img src="https://placehold.co/184x132/0d141f/9ec5e8?text=ОБЪЕДИНЕНИЕ"
 alt="Грамота за активное участие в жизни детского объединения"
 class="achievement-thumb">
-
 <div>
 <span class="info-key">ДЕТСКОЕ ОБЪЕДИНЕНИЕ</span>
 <p class="info-val mt-0.5">
-<strong>Грамота</strong> за активное участие в жизни
-
-детского объединения.
+<strong>Грамота</strong> за активное участие в жизни детского объединения.
 </p>
 </div>
 </div>
 </div>
 <div class="achievement-box">
-<img
+<img src="https://placehold.co/184x132/0d141f/9ec5e8?text=ДИПЛОМ+2+МЕСТО"
 
-src="https://placehold.co/184x132/0d141f/9ec5e8?text=ДИПЛОМ+2+МЕСТО"
-alt="Диплом за 2 место в онлайн-акции Безопасный интернет"
-class="achievement-thumb">
-
+alt="Диплом за 2 место в онлайн-акции Безопасный интернет" class="achievement-thumb">
 <div>
 <span class="info-key">ОНЛАЙН-АКЦИЯ // 2 МЕСТО</span>
 <p class="info-val mt-0.5">
-<strong>Диплом за 2 место</strong> в онлайн-акции
-«Безопасный интернет», посвященная Международному дню безопасного
-интернета.
+<strong>Диплом за 2 место</strong> в онлайн-акции «Безопасный интернет»,
+посвященная Международному дню безопасного интернета.
 </p>
 </div>
 </div>
 </section>
 <section id="career" class="section-view">
 <div class="section-header">
-
 <span class="header-code">// SEC_05 // КАРЬЕРА</span>
 <div>
 <h1 class="section-heading">Карьера</h1>
-<p class="font-mono text-xs mt-0.5" style="color:
-
-var(--ice-blue);">
-
-Профессии после колледжа и карьерная траектория
-
-(2029–2044)
+<p class="font-mono text-xs mt-0.5" style="color: var(--ice-blue);">
+Профессии после колледжа и карьерная траектория (2029–2044)
 </p>
 </div>
 <span class="ice-tag">2029–2044</span>
 </div>
 <div class="brutal-card">
 <p class="info-val">
-Специальность СПО 08.02.01 «Строительство и эксплуатация
-зданий и сооружений» (квалификация — техник) обладает высоким
-карьерным потенциалом благодаря устойчивому спросу в строительной
-отрасли и сфере ЖКХ.
+Специальность СПО 08.02.01 «Строительство и эксплуатация зданий и
+сооружений» (квалификация — техник) обладает высоким карьерным потенциалом
+благодаря устойчивому спросу в строительной отрасли и сфере ЖКХ.
 </p>
 </div>
 <div class="grid-2">
 <div class="brutal-card">
-<h2 class="card-title">Кем я могу стать после
-
-колледжа</h2>
-
+<h2 class="card-title">Кем я могу стать после колледжа</h2>
 <ul class="bullet-list">
-<li><strong>Техник-проектировщик</strong> (разработка
+<li><strong>Техник-проектировщик</strong> (разработка планов, чертежей,
+проектной документации в графических программах)</li>
+<li><strong>Техник ПТО</strong> (составление строительной сметы, ведение
+документации производственно-технического отдела, расчет материалов)</li>
+<li><strong>Мастер строительных и монтажных работ</strong> — руководит
+бригадой на участке, контролирует качество и сроки выполнения работ.</li>
+<li><strong>Прораб (производитель работ)</strong> — управляет строительным
+процессом на объекте, ведет документацию, взаимодействует с заказчиком и
+подрядчиками.</li>
+<li><strong>Инженер / техник по надзору и контролю качества</strong> —
+проверка соответствия строительных работ проекту, СНиП и ГОСТам.</li>
+<li><strong>Специалист по эксплуатации и обслуживанию зданий</strong> —
+работа в управляющих компаниях, ЖКХ или службах эксплуатации крупных объектов.</li>
 
-планов, чертежей, проектной документации в графических
-программах)</li>
-
-<li><strong>Техник ПТО</strong> (составление
-
-строительной сметы, ведение документации производственно-технического
-отдела, расчет материалов)</li>
-
-<li><strong>Мастер строительных и монтажных
-
-работ</strong> — руководит бригадой на участке, контролирует качество
-и сроки выполнения работ.</li>
-
-<li><strong>Прораб (производитель работ)</strong> —
-управляет строительным процессом на объекте, ведет документацию,
-взаимодействует с заказчиком и подрядчиками.</li>
-
-<li><strong>Инженер / техник по надзору и контролю
-качества</strong> — проверка соответствия строительных работ проекту,
-СНиП и ГОСТам.</li>
-
-<li><strong>Специалист по эксплуатации и обслуживанию
-зданий</strong> — работа в управляющих компаниях, ЖКХ или службах
-эксплуатации крупных объектов.</li>
-
-<li><strong>Чертежник / проектировщик</strong> —
-разработка и оформление проектной документации в AutoCAD, Revit или
-других CAD-программах.</li>
-
+<li><strong>Чертежник / проектировщик</strong> — разработка и оформление
+проектной документации в AutoCAD, Revit или других CAD-программах.</li>
 </ul>
-
 </div>
 <div class="brutal-card">
 <h2 class="card-title">Примерная карьера моего роста</h2>
 <div class="career-rail">
 <div class="career-item">
 <div class="career-period">2029 год</div>
-<div class="info-val">Окончание колледжа ЮУрГТК по
-
-специальности 08.02.01</div>
-
+<div class="info-val">Окончание колледжа ЮУрГТК по специальности
+08.02.01</div>
 </div>
 <div class="career-item">
 <div class="career-period">2029–2033 год</div>
-<div class="info-val">Поступление в ЮУрГУ на
-
-направление 08.03.01 «Строительство»</div>
-
+<div class="info-val">Поступление в ЮУрГУ на направление 08.03.01
+«Строительство»</div>
 </div>
 <div class="career-item">
 <div class="career-period">2033–2035 год</div>
-<div class="info-val">Мастер строительных и монтажных
-
-работ (СМР)</div>
+<div class="info-val">Мастер строительных и монтажных работ (СМР)</div>
 </div>
 <div class="career-item">
 <div class="career-period">2035–2038 год</div>
-<div class="info-val">Производитель работ
-
-(прораб)</div>
+<div class="info-val">Производитель работ (прораб)</div>
 </div>
 <div class="career-item">
 <div class="career-period">2038–2041 год</div>
-<div class="info-val">Начальник участка или
-
-руководитель строительства</div>
-
+<div class="info-val">Начальник участка или руководитель строительства</div>
 </div>
 <div class="career-item">
 <div class="career-period">2041–2044 год</div>
@@ -1134,91 +927,60 @@ var(--ice-blue);">
 <span class="header-code">// SEC_06 // РЕКОМЕНДАЦИИ</span>
 <div>
 <h1 class="section-heading">Рекомендации</h1>
-<p class="font-mono text-xs mt-0.5" style="color:
-
-var(--ice-blue);">
-
-Куратор группы, преподаватель спецдисциплин и
-
-производственная практика
-
+<p class="font-mono text-xs mt-0.5" style="color: var(--ice-blue);">
+Куратор группы, преподаватель спецдисциплин и производственная практика
 </p>
 </div>
+
 <span class="ice-tag">ЮУрГТК // СЗ-245/Б</span>
 </div>
 <div class="grid-3">
 <div class="brutal-card">
 <h2 class="card-title">Куратор</h2>
-<p class="info-key mb-1">КУРАТОР ГРУППЫ СЗ-245/Б //
-
-ЮУрГТК</p>
-
-<p class="font-mono text-sm font-bold mb-2" style="color:
-
-var(--ice-blue);">
-
+<p class="info-key mb-1">КУРАТОР ГРУППЫ СЗ-245/Б // ЮУрГТК</p>
+<p class="font-mono text-sm font-bold mb-2" style="color: var(--ice-blue);">
 Аюпова Роза Фахретдиновна
 </p>
 <p class="info-val mb-3">
-«Рахматуллин Рамазан проявляет ответственность,
-дисциплину и дотошность в учебе, активно участвует в жизни группы и
-колледжа, ответственно относится к поручениям.»
-
+«Рахматуллин Рамазан проявляет ответственность, дисциплину и дотошность в
+учебе, активно участвует в жизни группы и колледжа, ответственно относится к
+поручениям.»
 </p>
 <span class="ice-tag">Аюпова Роза Фахретдиновна</span>
 </div>
 <div class="brutal-card">
 <h2 class="card-title">Преподаватель спецдисциплин</h2>
-<p class="info-key mb-1">СПЕЦИАЛЬНЫЕ ДИСЦИПЛИНЫ //
-
-08.02.01</p>
-
-<p class="font-mono text-sm font-bold mb-2" style="color:
-
-var(--ice-blue);">
-
+<p class="info-key mb-1">СПЕЦИАЛЬНЫЕ ДИСЦИПЛИНЫ // 08.02.01</p>
+<p class="font-mono text-sm font-bold mb-2" style="color: var(--ice-blue);">
 Тадина Вера Владимировна
 </p>
 <p class="info-val mb-3">
-«Студент внимательно подходит к изучению строительных
-
-дисциплин, черчению, расчетам и проектированию, проявляет
-аккуратность и стремление к профессиональному росту.»
-
+«Студент внимательно подходит к изучению строительных дисциплин, черчению,
+расчетам и проектированию, проявляет аккуратность и стремление к профессиональному
+росту.»
 </p>
 <span class="ice-tag">Тадина Вера Владимировна</span>
 </div>
 <div class="brutal-card">
-<h2 class="card-title">Рекомендация с производственной
-
-практики</h2>
-
+<h2 class="card-title">Рекомендация с производственной практики</h2>
 <p class="info-key mb-1">ПРОИЗВОДСТВЕННАЯ ПРАКТИКА //
-
 СТРОИТЕЛЬСТВО</p>
-
 <p class="info-val mb-3">
-Раздел подготовлен для размещения характеристики и
-отзыва руководителя производственной практики по строительству,
-эксплуатации и ремонту зданий и сооружений.
-
+Раздел подготовлен для размещения характеристики и отзыва руководителя
+производственной практики по строительству, эксплуатации и ремонту зданий и
+сооружений.
 </p>
-
-<span class="ice-tag">Слот производственной
-
-практики</span>
+<span class="ice-tag">Слот производственной практики</span>
 </div>
 </div>
 </section>
 <section id="contacts" class="section-view">
 <div class="section-header">
+
 <span class="header-code">// SEC_07 // КОНТАКТЫ</span>
 <div>
 <h1 class="section-heading">Контакты</h1>
-<p class="font-mono text-xs mt-0.5" style="color:
-
-var(--ice-blue);">
-
+<p class="font-mono text-xs mt-0.5" style="color: var(--ice-blue);">
 Телефон, электронная почта, VK и Telegram (@CIRPUCH)
 </p>
 </div>
@@ -1234,18 +996,14 @@ var(--ice-blue);">
 </li>
 <li class="info-row">
 <span class="info-key">Адрес электронной почты</span>
-<span
-
-class="info-val">ramazan29081999@gmail.com</span>
-
+<span class="info-val">ramazan29081999@gmail.com</span>
 </li>
 <li class="info-row">
 <span class="info-key">VK</span>
 <span class="info-val">
-<a href="https://vk.ru/id609212173" target="_blank"
+<a href="https://vk.ru/id609212173" target="_blank" rel="noopener noreferrer"
 
-rel="noopener noreferrer" style="color: var(--ice-blue);
-text-decoration: underline;">
+style="color: var(--ice-blue); text-decoration: underline;">
 
 https://vk.ru/id609212173
 </a>
@@ -1254,11 +1012,9 @@ https://vk.ru/id609212173
 <li class="info-row">
 <span class="info-key">ТГ (Telegram)</span>
 <span class="info-val">
-<a href="https://t.me/CIRPUCH" target="_blank"
+<a href="https://t.me/CIRPUCH" target="_blank" rel="noopener noreferrer"
 
-rel="noopener noreferrer" style="color: var(--ice-blue);
-text-decoration: underline;">
-
+style="color: var(--ice-blue); text-decoration: underline;">
 @CIRPUCH (https://t.me/CIRPUCH)
 </a>
 </span>
@@ -1268,21 +1024,14 @@ text-decoration: underline;">
 <div class="brutal-card">
 <h2 class="card-title">QR-код Telegram (@CIRPUCH)</h2>
 <div class="qr-card">
-<a href="https://t.me/CIRPUCH" target="_blank"
-rel="noopener noreferrer" aria-label="QR-код Telegram @CIRPUCH">
-<img src="IMG_20261205_141441_309.png" alt="QR-код
+<a href="https://t.me/CIRPUCH" target="_blank" rel="noopener noreferrer"
+aria-label="QR-код Telegram @CIRPUCH">
 
-Telegram @CIRPUCH" class="qr-graphic">
-
+<img id="telegramQrImg" alt="QR-код Telegram @CIRPUCH" class="qr-graphic">
 </a>
-<div class="font-mono text-xs" style="color:
-
-var(--ice-blue);">@CIRPUCH</div>
-
-<a href="https://t.me/CIRPUCH" target="_blank"
-
-rel="noopener noreferrer" class="standard-link">
-
+<div class="font-mono text-xs" style="color: var(--ice-blue);">@CIRPUCH</div>
+<a href="https://t.me/CIRPUCH" target="_blank" rel="noopener noreferrer"
+class="standard-link">
 <span>Открыть https://t.me/CIRPUCH</span>
 <span>></span>
 </a>
@@ -1293,29 +1042,129 @@ rel="noopener noreferrer" class="standard-link">
 </main>
 <footer class="kinetic-bottom-bar" id="kineticBottomBar">
 <div class="kinetic-progress-line" aria-hidden="true">
-<div class="kinetic-progress-fill"
-
-id="scrollProgressFill"></div>
+<div class="kinetic-progress-fill" id="scrollProgressFill"></div>
 </div>
 <div class="kinetic-bar-inner">
-<span>РАХМАТУЛЛИН РАМАЗАН // СЗ-245/Б // ЮУрГТК //
-
-08.02.01</span>
-
-<span class="kinetic-meta" id="kineticTelemetry">ПРОКРУТКА: 0%
-
-// ОБЛАСТЬ: 0PX</span>
+<span>РАХМАТУЛЛИН РАМАЗАН // СЗ-245/Б // ЮУрГТК // 08.02.01</span>
+<span class="kinetic-meta" id="kineticTelemetry">ПРОКРУТКА: 0% // ОБЛАСТЬ:
+0PX</span>
 </div>
 </footer>
 </div>
 <script>
-(function initKineticBottomBar() {
-const bar = document.getElementById('kineticBottomBar');
-const shell = document.getElementById('embedShell');
-const progressFill =
-document.getElementById('scrollProgressFill');
+(function initEmbeddedAssets() {
+function svgDataUrl(svgText) {
+return "data:image/svg+xml;utf8," + encodeURIComponent(svgText.trim());
+}
+const collegeLogoSvg = svgDataUrl([
+'<svg xmlns="http://www.w3.org/2000/svg" width="200" height="120" viewBox="0 0 200
+120">',
+'<rect width="200" height="120" fill="#0a0f17"/>',
+'<polygon points="100,12 38,76 162,76" fill="none" stroke="#9ec5e8" stroke-width="2.5"/>',
+'<line x1="58" y1="54" x2="142" y2="54" stroke="#9ec5e8" stroke-width="2"/>',
+'<text x="100" y="102" fill="#d6ebff" font-family="Courier New, monospace" font-size="22"
+font-weight="bold" text-anchor="middle">ЮУрГТК</text>',
+"</svg>"
+].join(""));
+const qrCardSvg = svgDataUrl([
+'<svg xmlns="http://www.w3.org/2000/svg" width="320" height="568" viewBox="0 0 320
+568">',
+'<rect width="320" height="568" fill="#141517"/>',
+'<rect x="34" y="100" width="252" height="330" rx="28" fill="#ffffff"/>',
 
-const telemetry = document.getElementById('kineticTelemetry');
+'<rect x="64" y="132" width="52" height="52" fill="#05070a"/>',
+'<rect x="72" y="140" width="36" height="36" fill="#ffffff"/>',
+'<rect x="79" y="147" width="22" height="22" fill="#05070a"/>',
+'<rect x="204" y="132" width="52" height="52" fill="#05070a"/>',
+'<rect x="212" y="140" width="36" height="36" fill="#ffffff"/>',
+'<rect x="219" y="147" width="22" height="22" fill="#05070a"/>',
+'<rect x="64" y="272" width="52" height="52" fill="#05070a"/>',
+'<rect x="72" y="280" width="36" height="36" fill="#ffffff"/>',
+'<rect x="79" y="287" width="22" height="22" fill="#05070a"/>',
+'<rect x="128" y="132" width="12" height="12" fill="#05070a"/>',
+'<rect x="148" y="140" width="12" height="20" fill="#05070a"/>',
+'<rect x="172" y="132" width="20" height="12" fill="#05070a"/>',
+'<rect x="128" y="160" width="20" height="12" fill="#05070a"/>',
+'<rect x="164" y="168" width="28" height="12" fill="#05070a"/>',
+'<rect x="64" y="196" width="16" height="12" fill="#05070a"/>',
+'<rect x="92" y="204" width="24" height="12" fill="#05070a"/>',
+'<rect x="64" y="228" width="28" height="12" fill="#05070a"/>',
+'<rect x="104" y="236" width="12" height="24" fill="#05070a"/>',
+'<rect x="204" y="196" width="24" height="12" fill="#05070a"/>',
+'<rect x="236" y="204" width="20" height="16" fill="#05070a"/>',
+'<rect x="196" y="228" width="28" height="12" fill="#05070a"/>',
+'<rect x="232" y="236" width="24" height="24" fill="#05070a"/>',
+'<rect x="128" y="268" width="24" height="12" fill="#05070a"/>',
+'<rect x="164" y="268" width="16" height="20" fill="#05070a"/>',
+'<rect x="192" y="276" width="24" height="12" fill="#05070a"/>',
+'<rect x="128" y="296" width="20" height="28" fill="#05070a"/>',
+'<rect x="160" y="304" width="32" height="12" fill="#05070a"/>',
+'<rect x="204" y="304" width="20" height="20" fill="#05070a"/>',
+'<rect x="236" y="288" width="20" height="36" fill="#05070a"/>',
+'<circle cx="160" cy="228" r="24" fill="#05070a"/>',
+'<polygon points="146,228 173,216 166,240 158,232" fill="#ffffff"/>',
+'<text x="160" y="388" fill="#05070a" font-family="Courier New, monospace" font-size="24"
+font-weight="bold" text-anchor="middle">@CIRPUCH</text>',
+"</svg>"
+].join(""));
+const sigilSilhouette = svgDataUrl([
+'<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540
+720">',
+'<rect width="540" height="720" fill="#05070a"/>',
+'<rect x="18" y="18" width="504" height="684" fill="#0a0f17" stroke="#9ec5e8"
+stroke-width="2"/>',
+'<circle cx="270" cy="255" r="112" fill="none" stroke="#9ec5e8" stroke-width="1"
+stroke-dasharray="5 5"/>',
+'<polygon points="270,122 380,255 270,388 160,255" fill="none" stroke="#52779b"
+stroke-width="1.2"/>',
+'<circle cx="270" cy="242" r="66" fill="#0d141f" stroke="#d6ebff" stroke-width="2"/>',
+'<path d="M135 530 C135 405, 405 405, 405 530" fill="#0d141f" stroke="#d6ebff"
+
+stroke-width="2"/>',
+'<line x1="270" y1="54" x2="270" y2="176" stroke="#9ec5e8" stroke-width="1.5"/>',
+'<text x="270" y="585" fill="#d6ebff" font-family="Courier New, monospace" font-size="18"
+font-weight="bold" text-anchor="middle">РАХМАТУЛЛИН РАМАЗАН</text>',
+'<text x="270" y="616" fill="#9ec5e8" font-family="Courier New, monospace" font-size="15"
+text-anchor="middle">СЗ-245/б // ЮУрГТК</text>',
+'<text x="270" y="646" fill="#52779b" font-family="Courier New, monospace" font-size="12"
+text-anchor="middle">08.02.01 // ЧЕЛЯБИНСК</text>',
+"</svg>"
+].join(""));
+document.querySelectorAll(".js-college-logo").forEach(function (logo) {
+logo.src = collegeLogoSvg;
+});
+const qrImg = document.getElementById("telegramQrImg");
+if (qrImg) {
+qrImg.src = qrCardSvg;
+}
+const primaryDriveUrl =
+"https://drive.google.com/uc?export=view&id=1k-pvHayqv3jTkDfiR8ijvFUfzr-NHiIc";
+const fallbackDriveUrl =
+"https://lh3.googleusercontent.com/d/1k-pvHayqv3jTkDfiR8ijvFUfzr-NHiIc";
+document.querySelectorAll(".js-drive-media").forEach(function (mediaEl) {
+mediaEl.src = primaryDriveUrl;
+mediaEl.addEventListener("error", function handleMediaError() {
+try {
+const stage = mediaEl.dataset.stage || "0";
+if (stage === "0") {
+mediaEl.dataset.stage = "1";
+mediaEl.src = fallbackDriveUrl;
+} else if (stage === "1") {
+mediaEl.dataset.stage = "2";
+mediaEl.src = sigilSilhouette;
+}
+} catch (err) {
+mediaEl.src = sigilSilhouette;
+}
+});
+});
+})();
+(function initKineticBottomBar() {
+const bar = document.getElementById("kineticBottomBar");
+const shell = document.getElementById("embedShell");
+const progressFill = document.getElementById("scrollProgressFill");
+
+const telemetry = document.getElementById("kineticTelemetry");
 if (!bar || !shell) return;
 let targetOffsetY = 0;
 let currentOffsetY = 0;
@@ -1323,67 +1172,45 @@ let rafId = null;
 let lastScrollTop = 0;
 function computeMetrics() {
 try {
-const viewportH = window.innerHeight ||
-document.documentElement.clientHeight || 600;
-const viewportW = window.innerWidth ||
-document.documentElement.clientWidth || 800;
-
+const viewportH = window.innerHeight || document.documentElement.clientHeight || 600;
+const viewportW = window.innerWidth || document.documentElement.clientWidth || 800;
 const scrollTop = window.scrollY || window.pageYOffset ||
-
 document.documentElement.scrollTop || 0;
 const docHeight = Math.max(
 document.documentElement.scrollHeight || 0,
 shell.scrollHeight || 0,
 viewportH
 );
-const scrollableDistance = Math.max(docHeight - viewportH,
-
-1);
-
-const ratio = Math.min(Math.max(scrollTop /
-
-scrollableDistance, 0), 1);
-
+const scrollableDistance = Math.max(docHeight - viewportH, 1);
+const ratio = Math.min(Math.max(scrollTop / scrollableDistance, 0), 1);
 const delta = scrollTop - lastScrollTop;
 lastScrollTop = scrollTop;
-const wave = Math.sin(ratio * Math.PI) * -6 +
-
-Math.max(Math.min(delta * -0.15, 6), -6);
-
+const wave = Math.sin(ratio * Math.PI) * -6 + Math.max(Math.min(delta * -0.15, 6), -6);
 targetOffsetY = Number(wave.toFixed(2));
 const percent = Math.round(ratio * 100);
 if (progressFill) {
 progressFill.style.width = percent + "%";
 }
 if (telemetry) {
-telemetry.textContent = "ПРОКРУТКА: " + percent + "% //
-ОБЛАСТЬ: " + Math.round(viewportW) + "×" + Math.round(viewportH) +
-"PX";
+telemetry.textContent = "ПРОКРУТКА: " + percent + "% // ОБЛАСТЬ: " +
+Math.round(viewportW) + "×" + Math.round(viewportH) + "PX";
 }
 scheduleAnimation();
 } catch (err) {
-console.error("Ошибка расчёта положения нижней панели:",
-
-err);
+console.error("Ошибка расчёта положения нижней панели:", err);
 }
-
 }
 function stepMotion() {
 const diff = targetOffsetY - currentOffsetY;
 currentOffsetY += diff * 0.16;
 if (Math.abs(diff) < 0.08) {
+
 currentOffsetY = targetOffsetY;
-bar.style.setProperty("--kinetic-offset-y", currentOffsetY +
-
-"px");
-
+bar.style.setProperty("--kinetic-offset-y", currentOffsetY + "px");
 rafId = null;
 return;
 }
-bar.style.setProperty("--kinetic-offset-y",
-
-currentOffsetY.toFixed(2) + "px");
-
+bar.style.setProperty("--kinetic-offset-y", currentOffsetY.toFixed(2) + "px");
 rafId = window.requestAnimationFrame(stepMotion);
 }
 function scheduleAnimation() {
@@ -1391,10 +1218,8 @@ if (!rafId) {
 rafId = window.requestAnimationFrame(stepMotion);
 }
 }
-window.addEventListener("scroll", computeMetrics, { passive:
-true });
-window.addEventListener("resize", computeMetrics, { passive:
-true });
+window.addEventListener("scroll", computeMetrics, { passive: true });
+window.addEventListener("resize", computeMetrics, { passive: true });
 if (typeof ResizeObserver === "function") {
 const observer = new ResizeObserver(function () {
 computeMetrics();
@@ -1410,7 +1235,6 @@ const sectionViews = document.querySelectorAll(".section-view");
 const shell = document.getElementById("embedShell");
 function selectSection(sectionId, btn) {
 try {
-
 if (!sectionId) return;
 const targetSection = document.getElementById(sectionId);
 if (!targetSection) return;
@@ -1420,18 +1244,15 @@ sec.classList.remove("active");
 tabButtons.forEach(function (b) {
 b.classList.remove("active");
 });
+
 targetSection.classList.add("active");
-const activeBtn = btn ||
-
-document.querySelector('.tab-btn[data-section="' + sectionId + '"]');
-
+const activeBtn = btn || document.querySelector('.tab-btn[data-section="' + sectionId +
+'"]');
 if (activeBtn) {
 activeBtn.classList.add("active");
 }
 if (shell && typeof shell.scrollIntoView === "function") {
-shell.scrollIntoView({ behavior: "smooth", block:
-
-"nearest" });
+shell.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 } catch (err) {
 console.error("Ошибка переключения раздела:", err);
