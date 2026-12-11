@@ -42,8 +42,8 @@ background-size: 32px 32px;
 .embed-shell {
 width: 100%;
 max-width: 100%;
-
 position: relative;
+
 display: flex;
 flex-direction: column;
 padding-bottom: 5.5rem;
@@ -89,9 +89,9 @@ gap: 0.6rem;
 .brand-unit {
 display: inline-flex;
 align-items: center;
-
 gap: 0.55rem;
 font-family: var(--font-mono);
+
 font-weight: 700;
 font-size: clamp(0.76rem, 1vw, 0.92rem);
 letter-spacing: 0.1em;
@@ -137,9 +137,9 @@ font-family: var(--font-mono);
 font-size: clamp(0.68rem, 0.82vw, 0.78rem);
 text-transform: uppercase;
 letter-spacing: 0.06em;
-
 cursor: pointer;
 transition: background-color 0.14s ease, color 0.14s ease,
+
 border-color 0.14s ease;
 }
 .tab-btn:hover {
@@ -185,9 +185,9 @@ width: 100%;
 background-color: var(--bg-panel);
 border: 1px solid var(--ice-blue);
 border-left: 5px solid var(--ice-blue);
-
 padding: 0.85rem 1.1rem;
 position: relative;
+
 display: flex;
 flex-wrap: wrap;
 align-items: center;
@@ -225,6 +225,28 @@ border: 1px solid var(--ice-blue);
 padding: 0.25rem 0.55rem;
 display: inline-block;
 }
+.download-btn {
+display: inline-flex;
+align-items: center;
+gap: 0.4rem;
+font-family: var(--font-mono);
+font-size: 0.7rem;
+font-weight: 700;
+text-transform: uppercase;
+letter-spacing: 0.08em;
+color: var(--bg-black);
+background-color: var(--ice-blue);
+
+border: 1px solid var(--ice-blue);
+padding: 0.25rem 0.65rem;
+text-decoration: none;
+cursor: pointer;
+transition: background-color 0.14s ease, color 0.14s ease;
+}
+.download-btn:hover {
+background-color: var(--bg-panel);
+color: var(--ice-light);
+}
 .brutal-card {
 width: 100%;
 background-color: var(--bg-card);
@@ -233,7 +255,6 @@ padding: 0.95rem 1.1rem;
 transition: border-color 0.14s ease;
 }
 .brutal-card:hover {
-
 border-color: var(--ice-blue);
 }
 .card-title {
@@ -263,6 +284,7 @@ display: grid;
 width: 100%;
 grid-template-columns: 1fr;
 gap: 0.85rem;
+
 }
 @media (min-width: 900px) {
 .grid-3 {
@@ -281,7 +303,6 @@ grid-template-columns: minmax(210px, 265px) minmax(0, 1fr);
 }
 }
 .media-frame {
-
 width: 100%;
 max-height: 290px;
 aspect-ratio: 3 / 4;
@@ -311,6 +332,7 @@ font-size: 0.65rem;
 letter-spacing: 0.08em;
 }
 .media-sub {
+
 margin-top: 0.55rem;
 padding: 0.45rem 0.6rem;
 background-color: var(--bg-panel);
@@ -329,7 +351,6 @@ padding: 0.48rem 0;
 border-bottom: 1px dashed rgba(158, 197, 232, 0.16);
 display: flex;
 flex-direction: column;
-
 gap: 0.12rem;
 }
 .info-row:last-child {
@@ -359,6 +380,7 @@ font-size: 0.89rem;
 color: var(--ice-light);
 }
 .bullet-list li:last-child {
+
 margin-bottom: 0;
 }
 .bullet-list li::before {
@@ -377,7 +399,6 @@ display: flex;
 flex-direction: column;
 gap: 0.6rem;
 transition: border-color 0.14s ease;
-
 }
 .achievement-slot:hover {
 border-color: var(--ice-blue);
@@ -407,6 +428,7 @@ margin-left: 0.35rem;
 display: flex;
 flex-direction: column;
 gap: 0.6rem;
+
 }
 .career-item {
 position: relative;
@@ -426,7 +448,6 @@ border: 2px solid var(--ice-blue);
 transform: rotate(45deg);
 }
 .career-period {
-
 font-family: var(--font-mono);
 font-size: 0.78rem;
 font-weight: 700;
@@ -455,6 +476,7 @@ background-color: var(--ice-blue);
 color: var(--bg-black);
 font-weight: 700;
 }
+
 .qr-card {
 width: 100%;
 border: 1px solid var(--ice-blue);
@@ -474,7 +496,6 @@ object-fit: contain;
 border: 2px solid var(--ice-blue);
 background-color: #141517;
 display: block;
-
 }
 .kinetic-bottom-bar {
 position: fixed;
@@ -503,6 +524,7 @@ width: var(--scroll-progress, 0%);
 background-color: var(--ice-blue);
 transition: width 0.12s linear;
 }
+
 .kinetic-bar-inner {
 padding: 0.55rem 0.95rem;
 display: flex;
@@ -522,7 +544,6 @@ padding: 0.6rem 1.4rem;
 }
 .kinetic-meta {
 color: var(--ice-blue);
-
 }
 </style>
 </head>
@@ -551,6 +572,7 @@ stroke-width="3"/>
 stroke-width="2.5"/>
 <line x1="46" y1="36" x2="134" y2="36" stroke="#d6ebff"
 stroke-width="2.5"/>
+
 <line x1="36" y1="48" x2="144" y2="48" stroke="#d6ebff"
 stroke-width="2.5"/>
 <polygon points="92,64 166,64 129,102" fill="#52779b" stroke="#d6ebff"
@@ -570,7 +592,6 @@ data-section="home">Главная</button>
 <button type="button" class="tab-btn"
 data-section="resume">Резюме</button>
 <button type="button" class="tab-btn"
-
 data-section="study">Обучение</button>
 <button type="button" class="tab-btn"
 data-section="achievements">Достижения</button>
@@ -599,6 +620,7 @@ stroke-width="2.5"/>
 stroke-width="2.5"/>
 <line x1="36" y1="48" x2="144" y2="48" stroke="#d6ebff"
 stroke-width="2.5"/>
+
 <polygon points="92,64 166,64 129,102" fill="#52779b" stroke="#d6ebff"
 stroke-width="2"/>
 <rect x="6" y="64" width="168" height="36" fill="#0a0f17"
@@ -618,7 +640,6 @@ font-weight="bold" text-anchor="middle">ЮУрГТК</text>
 </div>
 <span class="ice-tag">08.02.01 // 2025–2029</span>
 </div>
-
 <div class="lead-grid">
 <div class="brutal-card">
 <h2 class="card-title">ID // 08.02.01</h2>
@@ -647,6 +668,7 @@ font-weight="bold" text-anchor="middle">ЮУрГТК</text>
 <li class="info-row">
 <span class="info-key">Группа и квалификация</span>
 <span class="info-val">Группа СЗ-245/б // Специальность 08.02.01
+
 «Строительство и эксплуатация зданий и сооружений» // Квалификация:
 «Техник»</span>
 </li>
@@ -666,10 +688,14 @@ font-weight="bold" text-anchor="middle">ЮУрГТК</text>
 Ильдарович</h1>
 <p class="font-mono text-xs mt-0.5" style="color: var(--ice-blue);">
 Будущий техник-строитель // Специальность 08.02.01
-
 </p>
 </div>
+<div class="flex flex-wrap items-center gap-2">
+<a href="rez.pdf" download="rez.pdf" class="download-btn">
+<span>[↓] Скачать резюме</span>
+</a>
 <span class="ice-tag">СЗ-245/Б</span>
+</div>
 </div>
 <div class="lead-grid">
 <div class="brutal-card">
@@ -690,6 +716,7 @@ font-weight="bold" text-anchor="middle">ЮУрГТК</text>
 <li class="info-row">
 <span class="info-key">Телефон</span>
 <span class="info-val">+7 909 350 11 89</span>
+
 </li>
 <li class="info-row">
 <span class="info-key">Электронная почта</span>
@@ -712,7 +739,6 @@ https://vk.ru/id609212173
 <li class="info-row">
 <span class="info-key">Интересы</span>
 <span class="info-val">Рисование, 3D-Моделирование, Миниатюры</span>
-
 </li>
 </ul>
 </div>
@@ -738,6 +764,7 @@ https://vk.ru/id609212173
 <span class="ice-tag">Ответственность</span>
 <span class="ice-tag">Коммуникабельность</span>
 <span class="ice-tag">Дотошность</span>
+
 <span class="ice-tag">Целеустремленность</span>
 <span class="ice-tag">Гибкость и адаптивность</span>
 <span class="ice-tag">Стойкость</span>
@@ -760,7 +787,6 @@ https://vk.ru/id609212173
 <polygon points="90,8 28,64 152,64" fill="rgba(158, 197, 232, 0.22)"
 stroke="#d6ebff"
 stroke-width="3"/>
-
 <line x1="58" y1="24" x2="122" y2="24" stroke="#d6ebff"
 stroke-width="2.5"/>
 <line x1="46" y1="36" x2="134" y2="36" stroke="#d6ebff"
@@ -786,6 +812,7 @@ font-weight="bold" text-anchor="middle">ЮУрГТК</text>
 </div>
 <span class="ice-tag">ФГОС 08.02.01</span>
 </div>
+
 <div class="grid-2">
 <div class="brutal-card">
 <h2 class="card-title">Виды деятельности</h2>
@@ -808,7 +835,6 @@ font-weight="bold" text-anchor="middle">ЮУрГТК</text>
 </ul>
 </div>
 <div class="brutal-card">
-
 <h2 class="card-title">Формируемый практический опыт</h2>
 <ul class="bullet-list">
 <li>Подбор строительных конструкций и материалов</li>
@@ -859,7 +885,6 @@ rel="noopener noreferrer" class="standard-link">
 target="_blank"
 rel="noopener noreferrer" class="standard-link">
 <span>Профстандарт «Бетонщик»</span>
-
 <span>></span>
 </a>
 </div>
@@ -882,6 +907,7 @@ rel="noopener noreferrer" class="standard-link">
 <span class="media-badge">[ФОТО // 01]</span>
 <img src="achievement_01.jpg" alt="Достижение — фото 1">
 </div>
+
 <span class="info-key">ЯЧЕЙКА ФОТО // 01</span>
 </div>
 <div class="achievement-slot">
@@ -907,7 +933,6 @@ rel="noopener noreferrer" class="standard-link">
 <h1 class="section-heading">Карьера</h1>
 <p class="font-mono text-xs mt-0.5" style="color: var(--ice-blue);">
 Профессии после колледжа и карьерная траектория (2029–2044)
-
 </p>
 </div>
 <span class="ice-tag">2029–2044</span>
@@ -930,6 +955,7 @@ rel="noopener noreferrer" class="standard-link">
 <li><strong>Техник ПТО</strong> (составление строительной сметы,
 ведение
 документации производственно-технического отдела, расчет
+
 материалов)</li>
 <li><strong>Мастер строительных и монтажных работ</strong> —
 руководит
@@ -955,7 +981,6 @@ CAD-программах.</li>
 <div class="brutal-card">
 <h2 class="card-title">Примерная карьера моего роста</h2>
 <div class="career-rail">
-
 <div class="career-item">
 <div class="career-period">2029 год</div>
 <div class="info-val">Окончание колледжа ЮУрГТК по специальности
@@ -978,6 +1003,7 @@ CAD-программах.</li>
 <div class="career-item">
 <div class="career-period">2038–2041 год</div>
 <div class="info-val">Начальник участка или руководитель
+
 строительства</div>
 </div>
 <div class="career-item">
@@ -1003,7 +1029,6 @@ CAD-программах.</li>
 <div class="grid-3">
 <div class="brutal-card">
 <h2 class="card-title">Куратор</h2>
-
 <p class="info-key mb-1">КУРАТОР ГРУППЫ СЗ-245/Б // ЮУрГТК</p>
 <p class="font-mono text-sm font-bold mb-2" style="color:
 var(--ice-blue);">
@@ -1026,6 +1051,7 @@ var(--ice-blue);">
 Тадина Вера Владимировна
 </p>
 <p class="info-val mb-3">
+
 «Студент внимательно подходит к изучению строительных дисциплин,
 черчению,
 расчетам и проектированию, проявляет аккуратность и стремление к
@@ -1051,7 +1077,6 @@ var(--ice-blue);">
 </section>
 <section id="contacts" class="section-view">
 <div class="section-header">
-
 <span class="header-code">// SEC_07 // КОНТАКТЫ</span>
 <div>
 <h1 class="section-heading">Контакты</h1>
@@ -1074,6 +1099,7 @@ var(--ice-blue);">
 <span class="info-val">ramazan29081999@gmail.com</span>
 </li>
 <li class="info-row">
+
 <span class="info-key">VK</span>
 <span class="info-val">
 <a href="https://vk.ru/id609212173" target="_blank" rel="noopener
@@ -1097,7 +1123,6 @@ style="color: var(--ice-blue); text-decoration: underline;">
 </div>
 <div class="brutal-card">
 <h2 class="card-title">QR-код Telegram (@CIRPUCH)</h2>
-
 <div class="qr-card">
 <a href="https://t.me/CIRPUCH" target="_blank" rel="noopener
 noreferrer"
@@ -1122,6 +1147,7 @@ class="standard-link">
 <div class="kinetic-progress-fill" id="scrollProgressFill"></div>
 </div>
 <div class="kinetic-bar-inner">
+
 <span>РАХМАТУЛЛИН РАМАЗАН // СЗ-245/Б // ЮУрГТК // 08.02.01</span>
 <span class="kinetic-meta" id="kineticTelemetry">ПРОКРУТКА: 0% //
 ОБЛАСТЬ:
@@ -1145,7 +1171,6 @@ try {
 const viewportH = window.innerHeight ||
 document.documentElement.clientHeight || 600;
 const viewportW = window.innerWidth ||
-
 document.documentElement.clientWidth || 800;
 const scrollTop = window.scrollY || window.pageYOffset ||
 document.documentElement.scrollTop || 0;
@@ -1170,6 +1195,7 @@ if (telemetry) {
 telemetry.textContent = "ПРОКРУТКА: " + percent + "% // ОБЛАСТЬ: " +
 Math.round(viewportW) + "×" + Math.round(viewportH) + "PX";
 }
+
 scheduleAnimation();
 } catch (err) {
 console.error("Ошибка расчёта положения нижней панели:", err);
@@ -1193,7 +1219,6 @@ if (!rafId) {
 rafId = window.requestAnimationFrame(stepMotion);
 }
 }
-
 window.addEventListener("scroll", computeMetrics, { passive: true });
 window.addEventListener("resize", computeMetrics, { passive: true });
 if (typeof ResizeObserver === "function") {
@@ -1218,6 +1243,7 @@ sectionViews.forEach(function (sec) {
 sec.classList.remove("active");
 });
 tabButtons.forEach(function (b) {
+
 b.classList.remove("active");
 });
 targetSection.classList.add("active");
@@ -1241,7 +1267,6 @@ selectSection(id, btn);
 });
 });
 })();
-
 </script>
 </body>
 </html>
